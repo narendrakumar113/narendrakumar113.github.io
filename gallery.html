@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery | Narendra Kumar – Block Coordinator, PCI India</title>
+  <meta name="description" content="Official photo gallery of Narendra Kumar showcasing community health outreach, field work, participatory training workshops, community groups, and block-level meetings in Uttar Pradesh." />
+  <meta name="keywords" content="Narendra Kumar Gallery, Narendra Kumar Photos, Narendra Kumar PCI India, Chandaus Aligarh Field Work, Community Health Outreach Photos" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://narendrakumar113.github.io/gallery.html" />
+
+  <meta property="og:title" content="Photo Gallery | Narendra Kumar – PCI India" />
+  <meta property="og:description" content="Field work, community sessions, training workshops, and program events of Narendra Kumar." />
+  <meta property="og:url" content="https://narendrakumar113.github.io/gallery.html" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root {
+      --navy: #0f2a44;
+      --navy-mid: #1a3f63;
+      --navy-dark: #071625;
+      --teal: #0d9488;
+      --teal-dark: #0f766e;
+      --teal-light: #14b8a6;
+      --teal-soft: #e6f6f4;
+      --teal-border: #b2e2dc;
+      --bg: #ffffff;
+      --bg-alt: #f4f7f9;
+      --text: #334155;
+      --text-strong: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow-sm: 0 4px 14px rgba(15, 42, 68, 0.06);
+      --shadow-md: 0 14px 36px rgba(15, 42, 68, 0.12);
+      --shadow-lg: 0 22px 54px rgba(15, 42, 68, 0.22);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --radius-pill: 999px;
+      --max-w: 1160px;
+      --transition: 0.25s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+    .container { width: 92%; max-width: var(--max-w); margin: 0 auto; position: relative; z-index: 2; }
+
+    /* Scroll Progress */
+    .scroll-progress {
+      position: fixed; top: 0; left: 0; height: 3.5px; width: 0%;
+      background: linear-gradient(90deg, var(--navy), var(--teal), var(--teal-light));
+      z-index: 4000;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 1200;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow var(--transition);
+    }
+    .site-header.scrolled { box-shadow: 0 8px 24px rgba(15, 42, 68, 0.08); }
+    .nav-wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 74px; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-monogram {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy), var(--teal-dark));
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 0.98rem;
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-size: 1.1rem; font-weight: 800; color: var(--navy); }
+    .brand-role { font-size: 0.74rem; color: var(--teal-dark); font-weight: 700; }
+
+    .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; }
+    .nav-links a { font-size: 0.92rem; font-weight: 600; color: var(--text); padding: 6px 2px; position: relative; }
+    .nav-links a:hover, .nav-links a.active { color: var(--navy); }
+    .nav-links a::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2.5px;
+      background: var(--teal); border-radius: 2px; transform: scaleX(0); transition: transform var(--transition);
+    }
+    .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .lang-toggle {
+      display: inline-flex; background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: var(--radius-pill); padding: 3px;
+    }
+    .lang-btn {
+      border: none; background: transparent; padding: 5px 11px;
+      font-size: 0.76rem; font-weight: 700; color: var(--text-muted);
+      border-radius: var(--radius-pill); cursor: pointer; transition: all var(--transition);
+    }
+    .lang-btn.active { background: var(--navy); color: #fff; }
+    .menu-toggle {
+      display: none; background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 10px; font-size: 1.15rem; color: var(--navy); cursor: pointer;
+    }
+
+    /* Hero Banner */
+    .page-hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 62%, #0f5f5a 100%);
+      color: #fff; padding: 64px 0 56px; position: relative; overflow: hidden;
+    }
+    .breadcrumb {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.82rem; color: rgba(255, 255, 255, 0.76); margin-bottom: 14px;
+    }
+    .breadcrumb a:hover { color: #99f6e4; }
+    .page-hero h1 { font-size: clamp(1.9rem, 3.8vw, 2.75rem); line-height: 1.15; margin-bottom: 12px; }
+    .page-hero p { max-width: 720px; color: rgba(255, 255, 255, 0.88); font-size: 1.03rem; }
+
+    /* Sections */
+    .section { padding: 64px 0; }
+    .section-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-header { margin-bottom: 30px; max-width: 720px; }
+    .eyebrow {
+      display: inline-block; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--teal-dark); background: var(--teal-soft);
+      border: 1px solid var(--teal-border); padding: 4px 12px; border-radius: var(--radius-pill); margin-bottom: 10px;
+    }
+    .section-header h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); color: var(--navy); margin-bottom: 8px; }
+    .section-header p { color: var(--text-muted); }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; margin-bottom: 28px;
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 10px; }
+    .filter-btn {
+      border: 1px solid var(--border); background: #fff; color: var(--text);
+      padding: 9px 18px; border-radius: var(--radius-pill); font-size: 0.88rem; font-weight: 600;
+      cursor: pointer; transition: all var(--transition);
+    }
+    .filter-btn:hover { border-color: var(--navy); color: var(--navy); }
+    .filter-btn.active {
+      background: var(--navy); border-color: var(--navy); color: #fff;
+      box-shadow: 0 6px 16px rgba(15, 42, 68, 0.16);
+    }
+    .count-pill {
+      font-size: 0.85rem; font-weight: 700; color: var(--teal-dark);
+      background: var(--teal-soft); border: 1px solid var(--teal-border);
+      padding: 6px 14px; border-radius: var(--radius-pill);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;
+    }
+    .gallery-card {
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow-sm); cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+    .gallery-card:hover {
+      transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--teal-border);
+    }
+    .gallery-card.hidden { display: none; }
+
+    .gallery-media {
+      aspect-ratio: 4 / 3; position: relative; overflow: hidden;
+      background: linear-gradient(135deg, #e7eef5 0%, #d8f0ed 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 20px; text-align: center; color: var(--navy);
+    }
+    .gallery-media img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-card:hover .gallery-media img { transform: scale(1.05); }
+
+    .slot-badge {
+      font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+      background: rgba(15, 42, 68, 0.1); color: var(--navy);
+      padding: 4px 10px; border-radius: var(--radius-pill); margin-bottom: 10px;
+    }
+    .slot-title { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .slot-file {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem; color: var(--teal-dark); background: rgba(255, 255, 255, 0.75);
+      padding: 3px 8px; border-radius: 6px;
+    }
+    .cat-tag {
+      position: absolute; top: 12px; left: 12px;
+      background: rgba(15, 42, 68, 0.85); color: #fff;
+      font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: var(--radius-pill);
+    }
+
+    .gallery-body { padding: 16px 18px; }
+    .gallery-body h3 { font-size: 1rem; color: var(--navy); margin-bottom: 4px; }
+    .gallery-body p { font-size: 0.86rem; color: var(--text-muted); }
+
+    /* Guide Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 24px; box-shadow: var(--shadow-sm);
+    }
+    .card h3 { color: var(--navy); font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--text); }
+    .step-badge {
+      display: inline-flex; width: 34px; height: 34px; border-radius: 9px;
+      background: var(--teal-soft); color: var(--teal-dark);
+      align-items: center; justify-content: center; font-weight: 800; margin-bottom: 12px;
+    }
+    .code-snippet {
+      margin-top: 22px; background: var(--navy-dark); color: #e2e8f0;
+      padding: 16px 18px; border-radius: 10px; overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 22px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.93rem;
+      cursor: pointer; border: 1.5px solid transparent; transition: all var(--transition);
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--navy), var(--navy-mid)); color: #fff; }
+    .btn-teal { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; }
+    .btn-outline { background: transparent; border-color: var(--navy); color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+
+    /* Lightbox */
+    .lightbox {
+      display: none; position: fixed; inset: 0; z-index: 3500;
+      background: rgba(7, 22, 37, 0.92); align-items: center; justify-content: center; padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-box {
+      background: #fff; border-radius: var(--radius); max-width: 820px; width: 100%;
+      padding: 22px; position: relative; box-shadow: var(--shadow-lg); text-align: center;
+      animation: zoomIn 0.24s ease;
+    }
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .lightbox-close {
+      position: absolute; top: 12px; right: 14px; width: 34px; height: 34px;
+      border-radius: 50%; border: none; background: var(--bg-alt); color: var(--navy);
+      font-size: 1.35rem; cursor: pointer;
+    }
+    .lightbox-stage {
+      min-height: 240px; border-radius: 10px; background: var(--bg-alt);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 20px; margin-bottom: 14px; overflow: hidden;
+    }
+    .lightbox-stage img { max-height: 62vh; border-radius: 8px; }
+    .lightbox-controls {
+      display: flex; justify-content: center; gap: 12px; margin-top: 12px;
+    }
+
+    /* Footer */
+    .site-footer { background: var(--navy-dark); color: rgba(255, 255, 255, 0.8); padding: 44px 0 24px; }
+    .footer-grid {
+      display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 28px;
+      padding-bottom: 26px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .footer-col h4 { color: #fff; margin-bottom: 12px; }
+    .footer-col ul { list-style: none; display: grid; gap: 8px; }
+    .footer-col a:hover { color: #99f6e4; }
+    .footer-bottom {
+      padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      font-size: 0.83rem; color: rgba(255, 255, 255, 0.65);
+    }
+
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 960px) {
+      .gallery-grid, .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 720px) {
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none; position: absolute; top: 74px; left: 0; right: 0; background: #fff;
+        flex-direction: column; align-items: flex-start; padding: 16px 4%; gap: 12px;
+        border-bottom: 1px solid var(--border); box-shadow: var(--shadow-md);
+      }
+      .nav-links.open { display: flex; }
+      .gallery-grid, .grid-3, .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-monogram">NK</span>
+        <span class="brand-text">
+          <span class="brand-name">Narendra Kumar</span>
+          <span class="brand-role">Block Coordinator · PCI India</span>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="hi">Hinglish</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Photo Gallery</span></div>
+        <h1 data-en="Field Work & Program Photo Gallery" data-hi="Field Work aur Program Photo Gallery">Field Work &amp; Program Photo Gallery</h1>
+        <p data-en="Organized visual archive for community outreach sessions, participatory training workshops, community groups, and block-level meetings." data-hi="Community outreach sessions, participatory training workshops, community groups aur block-level meetings ki photos ke liye tayar gallery.">
+          Organized visual archive for community outreach sessions, participatory training workshops, community groups, and block-level meetings.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="filter-group">
+            <button class="filter-btn active" data-filter="all" data-en="All Photos" data-hi="Sabhi Photos">All Photos</button>
+            <button class="filter-btn" data-filter="field" data-en="Field Work" data-hi="Field Work">Field Work</button>
+            <button class="filter-btn" data-filter="training" data-en="Training & Workshops" data-hi="Training & Workshops">Training &amp; Workshops</button>
+            <button class="filter-btn" data-filter="community" data-en="Community Groups" data-hi="Community Groups">Community Groups</button>
+            <button class="filter-btn" data-filter="events" data-en="Events & Meetings" data-hi="Events & Meetings">Events &amp; Meetings</button>
+          </div>
+          <div class="count-pill" id="visibleCount">12 Slots</div>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid">
+          <!-- Field Work -->
+          <article class="gallery-card" data-category="field" data-title="Community Outreach Visit" data-desc="Field Work · Chandaus / Aligarh">
+            <div class="gallery-media">
+              <span class="cat-tag">Field Work</span>
+              <span class="slot-badge">Photo Slot 01</span>
+              <div class="slot-title">Community Outreach Visit</div>
+              <span class="slot-file">images/field-1.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Community Outreach Visit</h3>
+              <p>Field Work · Ready for photo upload</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="field" data-title="Household Counselling Session" data-desc="Field Work · Family Planning & RCH">
+            <div class="gallery-media">
+              <span class="cat-tag">Field Work</span>
+              <span class="slot-badge">Photo Slot 02</span>
+              <div class="slot-title">Household Counselling Session</div>
+              <span class="slot-file">images/field-2.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Household Counselling Session</h3>
+              <p>Field Work · Family Planning &amp; RCH</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="field" data-title="Area Mapping & Household Listing" data-desc="Field Work · Community Tracking">
+            <div class="gallery-media">
+              <span class="cat-tag">Field Work</span>
+              <span class="slot-badge">Photo Slot 03</span>
+              <div class="slot-title">Area Mapping &amp; Listing</div>
+              <span class="slot-file">images/field-3.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Area Mapping &amp; Listing</h3>
+              <p>Field Work · Ready for photo upload</p>
+            </div>
+          </article>
+
+          <!-- Training & Workshops -->
+          <article class="gallery-card" data-category="training" data-title="Participatory Training Session" data-desc="Training & Workshops · Capacity Building">
+            <div class="gallery-media">
+              <span class="cat-tag">Training</span>
+              <span class="slot-badge">Photo Slot 04</span>
+              <div class="slot-title">Participatory Training Session</div>
+              <span class="slot-file">images/training-1.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Participatory Training Session</h3>
+              <p>Training &amp; Workshops · Capacity Building</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="training" data-title="Peer Educator Orientation" data-desc="Training & Workshops · Field Guidance">
+            <div class="gallery-media">
+              <span class="cat-tag">Training</span>
+              <span class="slot-badge">Photo Slot 05</span>
+              <div class="slot-title">Peer Educator Orientation</div>
+              <span class="slot-file">images/training-2.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Peer Educator Orientation</h3>
+              <p>Training &amp; Workshops · Field Guidance</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="training" data-title="Frontline Worker Coordination" data-desc="Training & Workshops · ANM, ASHA & AWW">
+            <div class="gallery-media">
+              <span class="cat-tag">Training</span>
+              <span class="slot-badge">Photo Slot 06</span>
+              <div class="slot-title">Frontline Staff Coordination</div>
+              <span class="slot-file">images/training-3.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Frontline Staff Coordination</h3>
+              <p>Training &amp; Workshops · ANM, ASHA &amp; AWW</p>
+            </div>
+          </article>
+
+          <!-- Community Groups -->
+          <article class="gallery-card" data-category="community" data-title="Women’s Group Dialogue" data-desc="Community Groups · Awareness Meeting">
+            <div class="gallery-media">
+              <span class="cat-tag">Community</span>
+              <span class="slot-badge">Photo Slot 07</span>
+              <div class="slot-title">Women’s Group Dialogue</div>
+              <span class="slot-file">images/community-1.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Women’s Group Dialogue</h3>
+              <p>Community Groups · Awareness Meeting</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="community" data-title="Mahila Arogya Samiti Meeting" data-desc="Community Groups · Health Committee">
+            <div class="gallery-media">
+              <span class="cat-tag">Community</span>
+              <span class="slot-badge">Photo Slot 08</span>
+              <div class="slot-title">Mahila Arogya Samiti</div>
+              <span class="slot-file">images/community-2.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Mahila Arogya Samiti</h3>
+              <p>Community Groups · Health Committee</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="community" data-title="Youth & Men’s Group Outreach" data-desc="Community Groups · Participation">
+            <div class="gallery-media">
+              <span class="cat-tag">Community</span>
+              <span class="slot-badge">Photo Slot 09</span>
+              <div class="slot-title">Youth &amp; Men’s Group Outreach</div>
+              <span class="slot-file">images/community-3.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Youth &amp; Men’s Group Outreach</h3>
+              <p>Community Groups · Participation</p>
+            </div>
+          </article>
+
+          <!-- Events & Meetings -->
+          <article class="gallery-card" data-category="events" data-title="Block Level Review Meeting" data-desc="Events & Meetings · Program Review">
+            <div class="gallery-media">
+              <span class="cat-tag">Events</span>
+              <span class="slot-badge">Photo Slot 10</span>
+              <div class="slot-title">Block Level Review Meeting</div>
+              <span class="slot-file">images/event-1.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Block Level Review Meeting</h3>
+              <p>Events &amp; Meetings · Program Review</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="events" data-title="Health Awareness Activity" data-desc="Events & Meetings · Community Camp">
+            <div class="gallery-media">
+              <span class="cat-tag">Events</span>
+              <span class="slot-badge">Photo Slot 11</span>
+              <div class="slot-title">Health Awareness Activity</div>
+              <span class="slot-file">images/event-2.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Health Awareness Activity</h3>
+              <p>Events &amp; Meetings · Community Camp</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="events" data-title="Team & Stakeholder Meeting" data-desc="Events & Meetings · Coordination">
+            <div class="gallery-media">
+              <span class="cat-tag">Events</span>
+              <span class="slot-badge">Photo Slot 12</span>
+              <div class="slot-title">Team &amp; Stakeholder Meeting</div>
+              <span class="slot-file">images/event-3.jpg</span>
+            </div>
+            <div class="gallery-body">
+              <h3>Team &amp; Stakeholder Meeting</h3>
+              <p>Events &amp; Meetings · Coordination</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO UPLOAD PHOTOS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Easy Upload Guide</span>
+          <h2 data-en="How to Add Real Photos Later" data-hi="Baad Me Real Photos Kaise Upload Karein">How to Add Real Photos Later</h2>
+          <p data-en="Simple 3-step method using GitHub on your phone." data-hi="Phone se GitHub par photos dalne ka aasan 3-step tareeka.">Simple 3-step method using GitHub on your phone.</p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <div class="card">
+            <div class="step-badge">1</div>
+            <h3 data-en="Create images/ Folder" data-hi="images/ Folder Banayein">Create <code>images/</code> Folder</h3>
+            <p data-en="Upload your photos into an images/ folder in your GitHub repository with short names like field-1.jpg, training-1.jpg, event-1.jpg." data-hi="GitHub repo me images/ folder ke andar photos upload karein (jaise field-1.jpg, training-1.jpg, event-1.jpg).">Upload your photos into an <code>images/</code> folder in your GitHub repository with short names like <code>field-1.jpg</code>, <code>training-1.jpg</code>, <code>event-1.jpg</code>.</p>
+          </div>
+          <div class="card">
+            <div class="step-badge">2</div>
+            <h3 data-en="Edit gallery.html" data-hi="gallery.html Edit Karein">Edit <code>gallery.html</code></h3>
+            <p data-en="Open gallery.html on GitHub, tap Edit, and replace the placeholder text inside .gallery-media with the img tag shown below." data-hi="GitHub par gallery.html khol kar Edit tap karein aur placeholder ki jagah neeche wala img tag paste kar dein.">Open <code>gallery.html</code> on GitHub, tap Edit, and replace the placeholder text inside <code>.gallery-media</code> with the <code>img</code> tag shown below.</p>
+          </div>
+          <div class="card">
+            <div class="step-badge">3</div>
+            <h3 data-en="Use Descriptive Alt Text" data-hi="SEO Alt Text Lagayein">Use Descriptive Alt Text</h3>
+            <p data-en="Always include Narendra Kumar and the activity name inside alt text so Google Image Search can identify the photos." data-hi="Alt text me hamesha Narendra Kumar aur photo ka vishay likhein taaki Google Image Search me bhi photos dikhein.">Always include <strong>Narendra Kumar</strong> and the activity name inside <code>alt</code> text so Google Image Search can identify the photos.</p>
+          </div>
+        </div>
+
+        <div class="code-snippet reveal">
+          &lt;img src="images/field-1.jpg" alt="Narendra Kumar - Community Outreach Visit, Chandaus Aligarh" loading="lazy" /&gt;
+        </div>
+
+        <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;" class="reveal">
+          <a href="experience.html" class="btn btn-outline">View Experience</a>
+          <a href="contact.html" class="btn btn-teal">Go to Contact Page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX POPUP -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <h3 id="lightboxTitle" style="color:var(--navy);margin-bottom:4px;"></h3>
+      <p id="lightboxDesc" style="color:var(--text-muted);font-size:0.9rem;"></p>
+      <div class="lightbox-controls">
+        <button class="btn btn-outline" id="prevBtn" type="button">← Prev</button>
+        <button class="btn btn-primary" id="nextBtn" type="button">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Narendra Kumar</h4>
+          <p style="font-size:0.9rem;color:rgba(255,255,255,0.75);">Block Coordinator, PCI India (Gavi HSS-3 UP) · Chandaus, Aligarh, Uttar Pradesh.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience &amp; Education</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:narendrasolanki113@gmail.com">narendrasolanki113@gmail.com</a></li>
+            <li><span>Hindi &amp; English</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Narendra Kumar. Official Professional Portfolio.</span>
+        <span>Photo Archive · Ready for Uploads</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const progressBar = document.getElementById("scrollProgress");
+      const header = document.getElementById("siteHeader");
+      window.addEventListener("scroll", () => {
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (progressBar && max > 0) progressBar.style.width = `${Math.min(100, (y / max) * 100)}%`;
+        if (header) header.classList.toggle("scrolled", y > 14);
+      }, { passive: true });
+
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+      }
+
+      const langBtns = document.querySelectorAll(".lang-btn");
+      const savedLang = localStorage.getItem("nk_portfolio_lang") || "en";
+      function setLang(lang) {
+        document.querySelectorAll("[data-en][data-hi]").forEach((el) => {
+          const t = el.getAttribute(lang === "hi" ? "data-hi" : "data-en");
+          if (t) el.textContent = t;
+        });
+        langBtns.forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
+        localStorage.setItem("nk_portfolio_lang", lang);
+      }
+      langBtns.forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+      setLang(savedLang);
+
+      // Category filter
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const cards = Array.from(document.querySelectorAll(".gallery-card"));
+      const countPill = document.getElementById("visibleCount");
+
+      function updateFilter(filter) {
+        let count = 0;
+        cards.forEach((card) => {
+          const show = filter === "all" || card.dataset.category === filter;
+          card.classList.toggle("hidden", !show);
+          if (show) count++;
+        });
+        if (countPill) countPill.textContent = `${count} Slots`;
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          updateFilter(btn.dataset.filter);
+        });
+      });
+
+      // Lightbox with Prev/Next
+      const lightbox = document.getElementById("lightbox");
+      const stage = document.getElementById("lightboxStage");
+      const lTitle = document.getElementById("lightboxTitle");
+      const lDesc = document.getElementById("lightboxDesc");
+      const closeBtn = document.getElementById("lightboxClose");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+      let activeIndex = 0;
+
+      function getVisibleCards() {
+        return cards.filter((c) => !c.classList.contains("hidden"));
+      }
+
+      function showLightbox(card) {
+        const visible = getVisibleCards();
+        activeIndex = visible.indexOf(card);
+        const img = card.querySelector("img");
+        lTitle.textContent = card.dataset.title || "";
+        lDesc.textContent = card.dataset.desc || "";
+        if (img) {
+          stage.innerHTML = `<img src="${img.src}" alt="${img.alt}" />`;
+        } else {
+          const fileHint = card.querySelector(".slot-file")?.textContent || "images/photo.jpg";
+          stage.innerHTML = `<strong style="color:var(--navy);font-size:1.1rem;margin-bottom:6px;">Photo Slot Ready</strong><span style="color:var(--text-muted);font-size:0.9rem;">Upload your photo as <code>${fileHint}</code></span>`;
+        }
+        lightbox.classList.add("open");
+      }
+
+      cards.forEach((card) => card.addEventListener("click", () => showLightbox(card)));
+
+      prevBtn.addEventListener("click", () => {
+        const visible = getVisibleCards();
+        if (!visible.length) return;
+        activeIndex = (activeIndex - 1 + visible.length) % visible.length;
+        showLightbox(visible[activeIndex]);
+      });
+
+      nextBtn.addEventListener("click", () => {
+        const visible = getVisibleCards();
+        if (!visible.length) return;
+        activeIndex = (activeIndex + 1) % visible.length;
+        showLightbox(visible[activeIndex]);
+      });
+
+      closeBtn.addEventListener("click", () => lightbox.classList.remove("open"));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) lightbox.classList.remove("open");
+      });
+
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach((r) => obs.observe(r));
+      } else {
+        reveals.forEach((r) => r.classList.add("visible"));
+      }
+    });
+  </script>
+</body>
+</html>
