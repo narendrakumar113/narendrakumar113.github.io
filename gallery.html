@@ -508,7 +508,7 @@
             </div>
             <div class="gallery-body">
               <h3>${photo.title}</h3>
-              <p>${photo.label} · ${photo.file}</p>
+              <p>${photo.label}</p>
             </div>
           `;
           card.addEventListener("click", () => openLightbox(idx));
@@ -523,7 +523,7 @@
         if (!p) return;
         stage.innerHTML = `<img src="images/${p.file}" alt="Narendra Kumar - ${p.title}" />`;
         lTitle.textContent = p.title;
-        lDesc.textContent = `${p.label} · images/${p.file}`;
+        lDesc.textContent = p.label;
         lCounter.textContent = `${activeIndex + 1} / ${currentList.length}`;
         lightbox.classList.add("open");
       }
