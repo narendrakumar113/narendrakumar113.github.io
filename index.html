@@ -12,25 +12,20 @@
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://narendrakumar113.github.io/" />
 
-  <!-- Open Graph / WhatsApp / LinkedIn / Facebook -->
   <meta property="og:title" content="Narendra Kumar | Block Coordinator, PCI India – Chandaus, Aligarh" />
   <meta property="og:description" content="Public Health & Community Mobilization professional working with PCI India (Gavi HSS-3 UP) in Chandaus, Aligarh, Uttar Pradesh." />
+  <meta property="og:image" content="https://narendrakumar113.github.io/images/profile.jpg" />
   <meta property="og:url" content="https://narendrakumar113.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_IN" />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Narendra Kumar | Block Coordinator, PCI India" />
-  <meta name="twitter:description" content="Official professional portfolio of Narendra Kumar — Community Health, Family Planning & RCH in Uttar Pradesh." />
-
-  <!-- Structured Data (JSON-LD Person Schema) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Narendra Kumar",
     "url": "https://narendrakumar113.github.io/",
+    "image": "https://narendrakumar113.github.io/images/profile.jpg",
     "jobTitle": "Block Coordinator",
     "worksFor": {
       "@type": "Organization",
@@ -54,21 +49,16 @@
       "Reproductive and Child Health",
       "Participatory Training",
       "Public Health Programs",
-      "Community Outreach",
-      "Frontline Health Worker Coordination"
+      "Community Outreach"
     ],
     "email": "mailto:narendrasolanki113@gmail.com"
   }
   </script>
 
   <style>
-    /* =====================================================================
-       1. DESIGN TOKENS & BASE RESET
-       ===================================================================== */
     :root {
       --navy: #0f2a44;
       --navy-mid: #1a3f63;
-      --navy-light: #245480;
       --navy-dark: #071625;
       --teal: #0d9488;
       --teal-dark: #0f766e;
@@ -77,7 +67,6 @@
       --teal-border: #b2e2dc;
       --bg: #ffffff;
       --bg-alt: #f4f7f9;
-      --bg-card: #ffffff;
       --text: #334155;
       --text-strong: #0f172a;
       --text-muted: #64748b;
@@ -96,17 +85,8 @@
       --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--text);
@@ -115,1366 +95,357 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+    .container { width: 92%; max-width: var(--max-w); margin: 0 auto; position: relative; z-index: 2; }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font-family: inherit;
-    }
-
-    .container {
-      width: 92%;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      position: relative;
-      z-index: 2;
-    }
-
-    /* =====================================================================
-       2. SCROLL PROGRESS BAR & TOP UTILITY BAR
-       ===================================================================== */
+    /* Scroll Progress & Utility Bar */
     .scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3.5px;
-      width: 0%;
+      position: fixed; top: 0; left: 0; height: 3.5px; width: 0%;
       background: linear-gradient(90deg, var(--navy), var(--teal), var(--teal-light));
       z-index: 4000;
-      transition: width 0.08s linear;
     }
-
     .utility-bar {
-      background: var(--navy-dark);
-      color: rgba(255, 255, 255, 0.85);
-      font-size: 0.8rem;
-      padding: 7px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: var(--navy-dark); color: rgba(255, 255, 255, 0.85);
+      font-size: 0.8rem; padding: 7px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
+    .utility-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .utility-left { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .utility-badge { display: inline-flex; align-items: center; gap: 6px; color: #99f6e4; font-weight: 600; }
+    .utility-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal-light); }
+    .utility-link:hover { color: #99f6e4; }
 
-    .utility-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .utility-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .utility-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: #99f6e4;
-      font-weight: 600;
-    }
-
-    .utility-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--teal-light);
-    }
-
-    .utility-link {
-      color: rgba(255, 255, 255, 0.9);
-      transition: color var(--transition);
-    }
-
-    .utility-link:hover {
-      color: #99f6e4;
-    }
-
-    /* =====================================================================
-       3. STICKY GLASSMORPHIC HEADER
-       ===================================================================== */
+    /* Header */
     .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 1200;
+      position: sticky; top: 0; z-index: 1200;
       background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
       transition: box-shadow var(--transition), background var(--transition);
     }
-
-    .site-header.scrolled {
-      background: rgba(255, 255, 255, 0.97);
-      box-shadow: 0 8px 26px rgba(15, 42, 68, 0.09);
-    }
-
-    .nav-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 76px;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
+    .site-header.scrolled { background: rgba(255, 255, 255, 0.97); box-shadow: 0 8px 26px rgba(15, 42, 68, 0.09); }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
     .brand-monogram {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
+      width: 42px; height: 42px; border-radius: 10px;
       background: linear-gradient(135deg, var(--navy), var(--teal-dark));
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 1rem;
-      letter-spacing: 0.02em;
-      box-shadow: var(--shadow-xs);
+      color: #fff; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1rem;
     }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-size: 1.12rem; font-weight: 800; color: var(--navy); }
+    .brand-role { font-size: 0.74rem; color: var(--teal-dark); font-weight: 700; }
 
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .brand-name {
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--navy);
-      letter-spacing: -0.02em;
-    }
-
-    .brand-role {
-      font-size: 0.74rem;
-      color: var(--teal-dark);
-      font-weight: 700;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.91rem;
-      font-weight: 600;
-      color: var(--text);
-      padding: 6px 2px;
-      position: relative;
-      transition: color var(--transition);
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--navy);
-    }
-
+    .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; }
+    .nav-links a { font-size: 0.93rem; font-weight: 600; color: var(--text); padding: 6px 2px; position: relative; transition: color var(--transition); }
+    .nav-links a:hover, .nav-links a.active { color: var(--navy); }
     .nav-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: -2px;
-      height: 2.5px;
-      border-radius: 2px;
-      background: var(--teal);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform var(--transition);
+      content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2.5px;
+      border-radius: 2px; background: var(--teal); transform: scaleX(0); transform-origin: left; transition: transform var(--transition);
     }
+    .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
 
-    .nav-links a:hover::after,
-    .nav-links a.active::after {
-      transform: scaleX(1);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .lang-toggle {
-      display: inline-flex;
-      background: var(--bg-alt);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-pill);
-      padding: 3px;
-    }
-
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .lang-toggle { display: inline-flex; background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius-pill); padding: 3px; }
     .lang-btn {
-      border: none;
-      background: transparent;
-      padding: 5px 11px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--text-muted);
-      border-radius: var(--radius-pill);
-      cursor: pointer;
-      transition: all var(--transition);
+      border: none; background: transparent; padding: 5px 11px;
+      font-size: 0.76rem; font-weight: 700; color: var(--text-muted);
+      border-radius: var(--radius-pill); cursor: pointer; transition: all var(--transition);
     }
-
-    .lang-btn.active {
-      background: var(--navy);
-      color: #ffffff;
-      box-shadow: 0 2px 8px rgba(15, 42, 68, 0.22);
-    }
-
+    .lang-btn.active { background: var(--navy); color: #fff; }
     .menu-toggle {
-      display: none;
-      background: var(--bg-alt);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 11px;
-      font-size: 1.15rem;
-      color: var(--navy);
-      cursor: pointer;
+      display: none; background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: 8px; padding: 7px 11px; font-size: 1.15rem; color: var(--navy); cursor: pointer;
     }
 
-    /* =====================================================================
-       4. BUTTONS
-       ===================================================================== */
+    /* Buttons */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 22px;
-      border-radius: var(--radius-sm);
-      font-weight: 600;
-      font-size: 0.93rem;
-      cursor: pointer;
-      border: 1.5px solid transparent;
-      transition: all var(--transition);
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: var(--radius-sm); font-weight: 600; font-size: 0.93rem;
+      cursor: pointer; border: 1.5px solid transparent; transition: all var(--transition);
     }
+    .btn-primary { background: linear-gradient(135deg, var(--navy), var(--navy-mid)); color: #fff; box-shadow: 0 8px 20px rgba(15, 42, 68, 0.2); }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-teal { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; box-shadow: var(--shadow-glow); }
+    .btn-teal:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .btn-outline { background: rgba(255, 255, 255, 0.8); border-color: var(--navy); color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; transform: translateY(-2px); }
+    .btn-ghost { background: var(--teal-soft); color: var(--teal-dark); border-color: var(--teal-border); }
+    .btn-ghost:hover { background: var(--teal); color: #fff; }
 
-    .btn-primary {
-      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
-      color: #ffffff;
-      box-shadow: 0 8px 20px rgba(15, 42, 68, 0.2);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 26px rgba(15, 42, 68, 0.28);
-    }
-
-    .btn-teal {
-      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
-      color: #ffffff;
-      box-shadow: var(--shadow-glow);
-    }
-
-    .btn-teal:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.06);
-    }
-
-    .btn-outline {
-      background: rgba(255, 255, 255, 0.78);
-      border-color: var(--navy);
-      color: var(--navy);
-    }
-
-    .btn-outline:hover {
-      background: var(--navy);
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    .btn-ghost {
-      background: var(--teal-soft);
-      color: var(--teal-dark);
-      border-color: var(--teal-border);
-    }
-
-    .btn-ghost:hover {
-      background: var(--teal);
-      color: #ffffff;
-    }
-
-    /* =====================================================================
-       5. HERO SECTION WITH NETWORK CANVAS
-       ===================================================================== */
+    /* Hero */
     .hero {
-      position: relative;
-      padding: 82px 0 76px;
+      position: relative; padding: 80px 0 74px;
       background:
         radial-gradient(circle at 12% 18%, rgba(13, 148, 136, 0.12), transparent 42%),
         radial-gradient(circle at 88% 82%, rgba(15, 42, 68, 0.08), transparent 45%),
         linear-gradient(135deg, #f8fafc 0%, #ebf6f5 100%);
-      border-bottom: 1px solid var(--border);
-      overflow: hidden;
+      border-bottom: 1px solid var(--border); overflow: hidden;
     }
-
-    #hero-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-      opacity: 0.6;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.3fr 0.9fr;
-      gap: 48px;
-      align-items: center;
-    }
+    #hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; opacity: 0.6; }
+    .hero-grid { display: grid; grid-template-columns: 1.28fr 0.92fr; gap: 48px; align-items: center; }
 
     .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 7px 15px;
-      border-radius: var(--radius-pill);
-      background: var(--teal-soft);
-      border: 1px solid var(--teal-border);
-      color: var(--teal-dark);
-      font-size: 0.81rem;
-      font-weight: 700;
-      margin-bottom: 18px;
+      display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px;
+      border-radius: var(--radius-pill); background: var(--teal-soft); border: 1px solid var(--teal-border);
+      color: var(--teal-dark); font-size: 0.81rem; font-weight: 700; margin-bottom: 18px;
     }
-
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--teal);
-      animation: pulseRing 2s infinite;
-    }
-
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); animation: pulseRing 2s infinite; }
     @keyframes pulseRing {
       0% { box-shadow: 0 0 0 0 rgba(13, 148, 136, 0.55); }
       70% { box-shadow: 0 0 0 9px rgba(13, 148, 136, 0); }
       100% { box-shadow: 0 0 0 0 rgba(13, 148, 136, 0); }
     }
 
-    .hero h1 {
-      font-size: clamp(2.2rem, 4.6vw, 3.45rem);
-      color: var(--navy);
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-      margin-bottom: 12px;
-    }
+    .hero h1 { font-size: clamp(2.2rem, 4.6vw, 3.45rem); color: var(--navy); line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .typing-line { font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 700; color: var(--teal-dark); min-height: 1.85em; margin-bottom: 18px; display: flex; align-items: center; flex-wrap: wrap; }
+    .cursor { display: inline-block; width: 2.5px; height: 1.18em; background: var(--teal); margin-left: 5px; animation: blink 0.85s infinite; }
+    @keyframes blink { 0%, 48% { opacity: 1; } 50%, 100% { opacity: 0; } }
 
-    .typing-line {
-      font-size: clamp(1.05rem, 2vw, 1.3rem);
-      font-weight: 700;
-      color: var(--teal-dark);
-      min-height: 1.85em;
-      margin-bottom: 18px;
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-    }
+    .hero-desc { font-size: 1.05rem; color: var(--text); max-width: 620px; margin-bottom: 24px; }
+    .hero-meta-row { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-bottom: 26px; font-size: 0.88rem; color: var(--navy); font-weight: 600; }
+    .hero-meta-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(255, 255, 255, 0.84); border: 1px solid var(--border); padding: 6px 12px; border-radius: 8px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
 
-    .cursor {
-      display: inline-block;
-      width: 2.5px;
-      height: 1.18em;
-      background: var(--teal);
-      margin-left: 5px;
-      animation: blink 0.85s infinite;
-    }
-
-    @keyframes blink {
-      0%, 48% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-
-    .hero-desc {
-      font-size: 1.05rem;
-      color: var(--text);
-      max-width: 620px;
-      margin-bottom: 26px;
-    }
-
-    .hero-meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      margin-bottom: 28px;
-      font-size: 0.9rem;
-      color: var(--navy);
-      font-weight: 600;
-    }
-
-    .hero-meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.82);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 8px;
-    }
-
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .hero-card-wrap {
-      position: relative;
-    }
-
+    /* Profile Photo Card */
     .hero-profile-card {
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(10px);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      box-shadow: var(--shadow-lg);
+      background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(10px);
+      border: 1px solid var(--border); border-radius: var(--radius-lg);
+      padding: 18px; box-shadow: var(--shadow-lg);
       animation: floatCard 5.5s ease-in-out infinite;
     }
-
-    @keyframes floatCard {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
+    @keyframes floatCard { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
 
     .portrait-frame {
-      aspect-ratio: 4 / 4.6;
-      border-radius: 14px;
+      aspect-ratio: 4 / 4.6; border-radius: 14px;
       background: linear-gradient(155deg, var(--navy) 0%, #1b4965 55%, var(--teal) 100%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      color: #ffffff;
-      padding: 24px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: #fff; text-align: center; position: relative; overflow: hidden;
     }
-
-    .portrait-frame::before {
-      content: "";
-      position: absolute;
-      width: 220px;
-      height: 220px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.07);
-      top: -60px;
-      right: -60px;
-    }
-
-    .portrait-initials {
-      width: 108px;
-      height: 108px;
-      border-radius: 50%;
-      border: 3px solid rgba(255, 255, 255, 0.6);
-      background: rgba(255, 255, 255, 0.14);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.5rem;
-      font-weight: 800;
-      margin-bottom: 14px;
-      letter-spacing: 0.02em;
-    }
-
     .portrait-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 12px;
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: top center; z-index: 2;
     }
+    .portrait-fallback {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px; z-index: 1;
+    }
+    .portrait-initials {
+      width: 104px; height: 104px; border-radius: 50%;
+      border: 3px solid rgba(255, 255, 255, 0.6); background: rgba(255, 255, 255, 0.14);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.4rem; font-weight: 800; margin-bottom: 12px;
+    }
+    .profile-card-footer { margin-top: 14px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .mini-kv { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .mini-kv span { display: block; font-size: 0.71rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; }
+    .mini-kv strong { font-size: 0.85rem; color: var(--navy); }
 
-    .profile-card-footer {
-      margin-top: 14px;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-    }
-
-    .mini-kv {
-      background: var(--bg-alt);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
-      text-align: left;
-    }
-
-    .mini-kv span {
-      display: block;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      font-weight: 700;
-    }
-
-    .mini-kv strong {
-      font-size: 0.86rem;
-      color: var(--navy);
-    }
-
-    /* =====================================================================
-       6. SECTIONS, HEADERS & GRIDS
-       ===================================================================== */
-    .section {
-      padding: 76px 0;
-    }
-
-    .section-alt {
-      background: var(--bg-alt);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-navy {
-      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, #114b5f 100%);
-      color: #ffffff;
-    }
-
-    .section-header {
-      margin-bottom: 40px;
-      max-width: 720px;
-    }
-
-    .section-header.center {
-      margin-left: auto;
-      margin-right: auto;
-      text-align: center;
-    }
+    /* Sections & Grids */
+    .section { padding: 72px 0; }
+    .section-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-navy { background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, #114b5f 100%); color: #fff; }
+    .section-header { margin-bottom: 38px; max-width: 720px; }
+    .section-header.center { margin-left: auto; margin-right: auto; text-align: center; }
 
     .eyebrow {
-      display: inline-block;
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--teal-dark);
-      background: var(--teal-soft);
-      border: 1px solid var(--teal-border);
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-      margin-bottom: 10px;
+      display: inline-block; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.09em;
+      text-transform: uppercase; color: var(--teal-dark); background: var(--teal-soft);
+      border: 1px solid var(--teal-border); padding: 4px 12px; border-radius: var(--radius-pill); margin-bottom: 10px;
     }
-
-    .section-navy .eyebrow {
-      background: rgba(20, 184, 166, 0.16);
-      border-color: rgba(20, 184, 166, 0.4);
-      color: #99f6e4;
-    }
-
-    .section-header h2 {
-      font-size: clamp(1.65rem, 3vw, 2.25rem);
-      color: var(--navy);
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
-
-    .section-navy .section-header h2 {
-      color: #ffffff;
-    }
-
-    .section-header p {
-      color: var(--text-muted);
-      font-size: 1rem;
-    }
-
-    .section-navy .section-header p {
-      color: rgba(255, 255, 255, 0.8);
-    }
+    .section-navy .eyebrow { background: rgba(20, 184, 166, 0.16); border-color: rgba(20, 184, 166, 0.4); color: #99f6e4; }
+    .section-header h2 { font-size: clamp(1.65rem, 3vw, 2.2rem); color: var(--navy); line-height: 1.2; margin-bottom: 10px; }
+    .section-navy .section-header h2 { color: #fff; }
+    .section-header p { color: var(--text-muted); }
+    .section-navy .section-header p { color: rgba(255, 255, 255, 0.82); }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
     .grid-asymmetric { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: start; }
 
-    /* =====================================================================
-       7. STATS & HIGHLIGHT CARDS
-       ===================================================================== */
+    /* Cards */
     .stat-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-top: 3.5px solid var(--teal);
-      border-radius: var(--radius);
-      padding: 26px 22px;
-      box-shadow: var(--shadow-sm);
+      background: #fff; border: 1px solid var(--border); border-top: 3.5px solid var(--teal);
+      border-radius: var(--radius); padding: 24px 20px; box-shadow: var(--shadow-sm);
       transition: transform var(--transition), box-shadow var(--transition);
     }
-
-    .stat-card:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .stat-value {
-      font-size: 1.7rem;
-      font-weight: 800;
-      color: var(--navy);
-      line-height: 1.2;
-      margin-bottom: 6px;
-    }
-
-    .stat-label {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
+    .stat-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .stat-value { font-size: 1.65rem; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .stat-label { font-size: 0.87rem; color: var(--text-muted); }
 
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-      box-shadow: var(--shadow-sm);
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 26px; box-shadow: var(--shadow-sm);
       transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
     }
-
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: rgba(13, 148, 136, 0.38);
-    }
-
-    .card h3 {
-      color: var(--navy);
-      font-size: 1.14rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--text);
-      font-size: 0.94rem;
-    }
-
+    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(13, 148, 136, 0.35); }
+    .card h3 { color: var(--navy); font-size: 1.13rem; margin-bottom: 8px; }
+    .card p { color: var(--text); font-size: 0.94rem; }
     .icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 11px;
+      width: 44px; height: 44px; border-radius: 11px;
       background: linear-gradient(135deg, var(--teal-soft), #cdeee9);
-      color: var(--teal-dark);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.98rem;
-      margin-bottom: 14px;
+      color: var(--teal-dark); display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 0.98rem; margin-bottom: 14px;
     }
 
-    /* =====================================================================
-       8. CHECK LISTS & KEY-VALUE SNAPSHOT
-       ===================================================================== */
-    .check-list {
-      list-style: none;
-      display: grid;
-      gap: 12px;
-    }
+    /* KV List & Checklist */
+    .kv-list { display: grid; gap: 11px; }
+    .kv-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 9px; border-bottom: 1px dashed var(--border); font-size: 0.91rem; }
+    .kv-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .kv-row span { color: var(--text-muted); }
+    .kv-row strong { color: var(--navy); text-align: right; }
 
-    .check-list.cols-2 {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px 28px;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 28px;
-      font-size: 0.94rem;
-      color: var(--text);
-    }
-
+    .check-list { list-style: none; display: grid; gap: 12px; }
+    .check-list.cols-2 { grid-template-columns: repeat(2, 1fr); gap: 14px 28px; }
+    .check-list li { position: relative; padding-left: 28px; font-size: 0.94rem; }
     .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      top: 0;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--teal-soft);
-      color: var(--teal-dark);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.72rem;
-      font-weight: 800;
+      content: "✓"; position: absolute; left: 0; top: 1px; width: 20px; height: 20px;
+      border-radius: 50%; background: var(--teal-soft); color: var(--teal-dark);
+      display: inline-flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 800;
     }
 
-    .kv-list {
-      display: grid;
-      gap: 12px;
-    }
-
-    .kv-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      padding-bottom: 10px;
-      border-bottom: 1px dashed var(--border);
-      font-size: 0.92rem;
-    }
-
-    .kv-row:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .kv-row span {
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .kv-row strong {
-      color: var(--navy);
-      text-align: right;
-    }
-
-    /* =====================================================================
-       9. INTERACTIVE TABS (RESPONSIBILITIES & UHI TOPICS)
-       ===================================================================== */
-    .tabs-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    .tab-btn {
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--text);
-      padding: 10px 20px;
-      border-radius: var(--radius-pill);
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all var(--transition);
-    }
-
-    .tab-btn:hover {
-      border-color: var(--navy);
-      color: var(--navy);
-    }
-
-    .tab-btn.active {
-      background: var(--navy);
-      border-color: var(--navy);
-      color: #ffffff;
-      box-shadow: 0 6px 16px rgba(15, 42, 68, 0.18);
-    }
-
-    .tab-panel {
-      display: none;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 30px;
-      box-shadow: var(--shadow-sm);
-      animation: fadeSlide 0.3s ease;
-    }
-
-    .tab-panel.active {
-      display: block;
-    }
-
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* =====================================================================
-       10. CAREER TIMELINE
-       ===================================================================== */
-    .timeline {
-      position: relative;
-      padding-left: 34px;
-      border-left: 3px solid var(--border-strong);
-    }
-
+    /* Timeline */
+    .timeline { position: relative; padding-left: 34px; border-left: 3px solid var(--border-strong); }
     .timeline-item {
-      position: relative;
-      margin-bottom: 26px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px 28px;
-      box-shadow: var(--shadow-sm);
-      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      position: relative; margin-bottom: 24px; background: #fff;
+      border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 26px;
+      box-shadow: var(--shadow-sm); transition: transform var(--transition), box-shadow var(--transition);
     }
-
-    .timeline-item:last-child {
-      margin-bottom: 0;
-    }
-
-    .timeline-item:hover {
-      transform: translateX(6px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--teal-border);
-    }
-
+    .timeline-item:last-child { margin-bottom: 0; }
+    .timeline-item:hover { transform: translateX(5px); box-shadow: var(--shadow-md); border-color: var(--teal-border); }
     .timeline-item::before {
-      content: "";
-      position: absolute;
-      left: -43px;
-      top: 30px;
-      width: 15px;
-      height: 15px;
-      border-radius: 50%;
-      background: var(--teal);
-      border: 3px solid #ffffff;
-      box-shadow: 0 0 0 2px var(--teal);
+      content: ""; position: absolute; left: -43px; top: 28px; width: 15px; height: 15px;
+      border-radius: 50%; background: var(--teal); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--teal);
     }
+    .timeline-item.current { border-left: 4px solid var(--navy); }
+    .timeline-item.current::before { background: var(--navy); box-shadow: 0 0 0 3px var(--teal); animation: pulseRing 2s infinite; }
+    .timeline-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+    .timeline-role { font-size: 1.2rem; font-weight: 800; color: var(--navy); }
+    .timeline-date { font-size: 0.81rem; font-weight: 700; color: var(--teal-dark); background: var(--teal-soft); border: 1px solid var(--teal-border); padding: 4px 12px; border-radius: var(--radius-pill); }
+    .timeline-org { font-size: 0.95rem; font-weight: 700; color: var(--text-strong); margin-bottom: 8px; }
 
-    .timeline-item.current {
-      border-left: 4px solid var(--navy);
+    /* Tabs */
+    .tabs-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .tab-btn {
+      border: 1px solid var(--border); background: #fff; color: var(--text);
+      padding: 10px 20px; border-radius: var(--radius-pill); font-size: 0.9rem; font-weight: 600;
+      cursor: pointer; transition: all var(--transition);
     }
+    .tab-btn.active, .tab-btn:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .tab-panel { display: none; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm); }
+    .tab-panel.active { display: block; animation: fadeSlide 0.28s ease; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-    .timeline-item.current::before {
-      background: var(--navy);
-      box-shadow: 0 0 0 3px var(--teal);
-      animation: pulseRing 2s infinite;
-    }
-
-    .timeline-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-      margin-bottom: 6px;
-    }
-
-    .timeline-role {
-      font-size: 1.22rem;
-      font-weight: 800;
-      color: var(--navy);
-    }
-
-    .timeline-date {
-      font-size: 0.81rem;
-      font-weight: 700;
-      color: var(--teal-dark);
-      background: var(--teal-soft);
-      border: 1px solid var(--teal-border);
-      padding: 4px 12px;
-      border-radius: var(--radius-pill);
-    }
-
-    .timeline-org {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--text-strong);
-      margin-bottom: 10px;
-    }
-
-    .timeline-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .tag {
-      font-size: 0.77rem;
-      font-weight: 600;
-      background: var(--bg-alt);
-      border: 1px solid var(--border);
-      color: var(--navy);
-      padding: 4px 10px;
-      border-radius: 6px;
-    }
-
-    /* =====================================================================
-       11. PROCESS STEPS & STAKEHOLDER NETWORK
-       ===================================================================== */
-    .process-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px 22px;
-      box-shadow: var(--shadow-sm);
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-
-    .process-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .step-number {
-      font-size: 2.3rem;
-      font-weight: 900;
-      color: rgba(13, 148, 136, 0.22);
-      line-height: 1;
-      margin-bottom: 10px;
-    }
-
+    /* Stakeholder Cards */
     .stakeholder-card {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-left: 4px solid var(--teal-light);
-      border-radius: 12px;
-      padding: 18px 20px;
-      transition: background var(--transition), transform var(--transition);
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16);
+      border-left: 4px solid var(--teal-light); border-radius: 12px; padding: 18px 20px;
     }
+    .stakeholder-card h4 { color: #fff; font-size: 1rem; margin-bottom: 4px; }
+    .stakeholder-card p { color: rgba(255, 255, 255, 0.78); font-size: 0.86rem; }
 
-    .stakeholder-card:hover {
-      background: rgba(255, 255, 255, 0.14);
-      transform: translateY(-3px);
+    /* Gallery Preview */
+    .gallery-preview-card {
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow-sm); transition: transform var(--transition), box-shadow var(--transition);
     }
-
-    .stakeholder-card h4 {
-      color: #ffffff;
-      font-size: 1rem;
-      margin-bottom: 4px;
-    }
-
-    .stakeholder-card p {
-      color: rgba(255, 255, 255, 0.78);
-      font-size: 0.86rem;
-      }
-
-    /* =====================================================================
-       12. SKILLS CHIPS & STRENGTH BARS
-       ===================================================================== */
-    .chip-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .chip {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      color: var(--navy);
-      padding: 9px 17px;
-      border-radius: var(--radius-pill);
-      font-size: 0.88rem;
-      font-weight: 600;
-      box-shadow: var(--shadow-xs);
-      transition: all var(--transition);
-    }
-
-    .chip:hover {
-      background: var(--navy);
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    /* =====================================================================
-       13. GALLERY & LIGHTBOX
-       ===================================================================== */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 26px;
-    }
-
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--text);
-      padding: 8px 18px;
-      border-radius: var(--radius-pill);
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all var(--transition);
-    }
-
-    .filter-btn.active,
-    .filter-btn:hover {
-      background: var(--navy);
-      border-color: var(--navy);
-      color: #ffffff;
-    }
-
-    .gallery-item {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      cursor: pointer;
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-
-    .gallery-item:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--shadow-md);
-    }
-
+    .gallery-preview-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
     .gallery-thumb {
-      aspect-ratio: 4 / 3;
-      background: linear-gradient(135deg, #e6eef5 0%, #d9f0ed 100%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      color: var(--navy);
-      padding: 20px;
-      text-align: center;
+      aspect-ratio: 4 / 3; background: linear-gradient(135deg, #e6eef5 0%, #d9f0ed 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: var(--navy); padding: 18px; text-align: center;
     }
+    .gallery-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery-caption { padding: 14px 16px; }
+    .gallery-caption h4 { font-size: 0.98rem; color: var(--navy); margin-bottom: 2px; }
+    .gallery-caption span { font-size: 0.82rem; color: var(--text-muted); }
 
-    .gallery-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+    /* FAQ */
+    .faq-list { display: grid; gap: 14px; max-width: 860px; margin: 0 auto; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-xs); }
+    .faq-q {
+      width: 100%; background: none; border: none; padding: 18px 22px; text-align: left;
+      font-size: 0.98rem; font-weight: 700; color: var(--navy);
+      display: flex; justify-content: space-between; align-items: center; gap: 14px; cursor: pointer;
     }
+    .faq-icon { font-size: 1.3rem; color: var(--teal-dark); transition: transform var(--transition); }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-a-inner { padding: 0 22px 18px; font-size: 0.93rem; color: var(--text); }
 
-    .gallery-caption {
-      padding: 15px 18px;
-    }
-
-    .gallery-caption h4 {
-      font-size: 0.98rem;
-      color: var(--navy);
-      margin-bottom: 3px;
-    }
-
-    .gallery-caption span {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-
-    .note-box {
-      margin-top: 24px;
-      background: var(--teal-soft);
-      border: 1px solid var(--teal-border);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      font-size: 0.9rem;
-      color: var(--navy);
-    }
-
-    /* =====================================================================
-       14. FAQ ACCORDION
-       ===================================================================== */
-    .faq-list {
-      display: grid;
-      gap: 14px;
-      max-width: 880px;
-      margin: 0 auto;
-    }
-
-    .faq-item {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow-xs);
-    }
-
-    .faq-question {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 20px 22px;
-      text-align: left;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--navy);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      cursor: pointer;
-    }
-
-    .faq-icon {
-      font-size: 1.35rem;
-      color: var(--teal-dark);
-      transition: transform var(--transition);
-    }
-
-    .faq-item.open .faq-icon {
-      transform: rotate(45deg);
-    }
-
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.35s ease;
-    }
-
-    .faq-answer-inner {
-      padding: 0 22px 20px;
-      font-size: 0.94rem;
-      color: var(--text);
-    }
-
-    /* =====================================================================
-       15. CTA BANNER, CONTACT & FOOTER
-       ===================================================================== */
+    /* CTA & Footer */
     .cta-banner {
       background: linear-gradient(135deg, var(--navy) 0%, #154360 58%, var(--teal-dark) 100%);
-      color: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 52px 36px;
-      text-align: center;
-      box-shadow: var(--shadow-lg);
+      color: #fff; border-radius: var(--radius-lg); padding: 48px 32px; text-align: center; box-shadow: var(--shadow-lg);
     }
+    .cta-banner h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 12px; }
+    .cta-banner p { color: rgba(255, 255, 255, 0.88); max-width: 640px; margin: 0 auto 24px; }
+    .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
-    .cta-banner h2 {
-      font-size: clamp(1.65rem, 3.2vw, 2.3rem);
-      margin-bottom: 12px;
-    }
+    .site-footer { background: var(--navy-dark); color: rgba(255, 255, 255, 0.8); padding: 50px 0 26px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 30px; padding-bottom: 28px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .footer-col h4 { color: #fff; margin-bottom: 12px; font-size: 1rem; }
+    .footer-col ul { list-style: none; display: grid; gap: 8px; }
+    .footer-col a { font-size: 0.9rem; color: rgba(255, 255, 255, 0.78); }
+    .footer-col a:hover { color: #99f6e4; }
+    .footer-bottom { padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 0.83rem; color: rgba(255, 255, 255, 0.65); }
 
-    .cta-banner p {
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 650px;
-      margin: 0 auto 28px;
-    }
-
-    .cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-    }
-
-    .site-footer {
-      background: var(--navy-dark);
-      color: rgba(255, 255, 255, 0.8);
-      padding: 56px 0 28px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 32px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-col h4 {
-      color: #ffffff;
-      margin-bottom: 14px;
-      font-size: 1rem;
-    }
-
-    .footer-col ul {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-    }
-
-    .footer-col a {
-      font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.78);
-      transition: color var(--transition);
-    }
-
-    .footer-col a:hover {
-      color: #99f6e4;
-    }
-
-    .footer-bottom {
-      padding-top: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      font-size: 0.83rem;
-      color: rgba(255, 255, 255, 0.65);
-    }
-
-    /* =====================================================================
-       16. MODALS, TOAST, BACK-TO-TOP & REVEAL
-       ===================================================================== */
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(7, 22, 37, 0.85);
-      z-index: 3000;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-box {
-      background: #ffffff;
-      border-radius: var(--radius);
-      max-width: 780px;
-      width: 100%;
-      max-height: 88vh;
-      overflow-y: auto;
-      padding: 26px;
-      position: relative;
-      box-shadow: var(--shadow-lg);
-      animation: zoomIn 0.25s ease;
-    }
-
-    @keyframes zoomIn {
-      from { opacity: 0; transform: scale(0.95); }
-      to { opacity: 1; transform: scale(1); }
-    }
-
-    .modal-close {
-      position: sticky;
-      top: 0;
-      float: right;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      border: none;
-      background: var(--bg-alt);
-      color: var(--navy);
-      font-size: 1.3rem;
-      cursor: pointer;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(90px);
-      background: var(--navy-dark);
-      color: #ffffff;
-      padding: 12px 22px;
-      border-radius: var(--radius-pill);
-      font-size: 0.9rem;
-      font-weight: 600;
-      box-shadow: var(--shadow-md);
-      z-index: 4000;
-      opacity: 0;
-      transition: all 0.3s ease;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    /* Modal, Toast, Back-to-Top, Reveal */
+    .modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(7, 22, 37, 0.85); z-index: 3000; align-items: center; justify-content: center; padding: 20px; }
+    .modal-backdrop.open { display: flex; }
+    .modal-box { background: #fff; border-radius: var(--radius); max-width: 680px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 26px; position: relative; box-shadow: var(--shadow-lg); }
+    .modal-close { position: sticky; top: 0; float: right; width: 34px; height: 34px; border-radius: 50%; border: none; background: var(--bg-alt); color: var(--navy); font-size: 1.3rem; cursor: pointer; }
 
     .back-to-top {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      border: none;
-      background: var(--navy);
-      color: #ffffff;
-      font-size: 1.15rem;
-      cursor: pointer;
-      box-shadow: var(--shadow-md);
-      opacity: 0;
-      pointer-events: none;
-      transition: all var(--transition);
-      z-index: 1500;
+      position: fixed; right: 20px; bottom: 20px; width: 42px; height: 42px; border-radius: 50%; border: none;
+      background: var(--navy); color: #fff; font-size: 1.1rem; cursor: pointer; box-shadow: var(--shadow-md);
+      opacity: 0; pointer-events: none; transition: all var(--transition); z-index: 1500;
     }
+    .back-to-top.show { opacity: 1; pointer-events: auto; }
+    .back-to-top:hover { background: var(--teal-dark); }
 
-    .back-to-top.show {
-      opacity: 1;
-      pointer-events: auto;
-    }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    .back-to-top:hover {
-      background: var(--teal-dark);
-      transform: translateY(-3px);
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.65s ease, transform 0.65s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    /* =====================================================================
-       17. RESPONSIVE BREAKPOINTS
-       ===================================================================== */
     @media (max-width: 1024px) {
       .grid-4 { grid-template-columns: repeat(2, 1fr); }
       .grid-3 { grid-template-columns: repeat(2, 1fr); }
-      .grid-asymmetric { grid-template-columns: 1fr; }
-      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .grid-asymmetric, .hero-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
     }
-
-    @media (max-width: 760px) {
+    @media (max-width: 720px) {
       .menu-toggle { display: inline-flex; }
       .nav-links {
-        display: none;
-        position: absolute;
-        top: 76px;
-        left: 0;
-        right: 0;
-        background: #ffffff;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 18px 4%;
-        gap: 12px;
-        border-bottom: 1px solid var(--border);
-        box-shadow: var(--shadow-md);
+        display: none; position: absolute; top: 76px; left: 0; right: 0; background: #fff;
+        flex-direction: column; align-items: flex-start; padding: 16px 4%; gap: 12px;
+        border-bottom: 1px solid var(--border); box-shadow: var(--shadow-md);
       }
       .nav-links.open { display: flex; }
-      .grid-2, .grid-3, .grid-4, .check-list.cols-2, .footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .hero { padding: 52px 0 58px; }
-      .section { padding: 56px 0; }
+      .grid-2, .grid-3, .grid-4, .check-list.cols-2, .footer-grid { grid-template-columns: 1fr; }
       .utility-bar { display: none; }
-      .cta-banner { padding: 36px 20px; }
-    }
-
-    @media print {
-      .site-header, .utility-bar, .scroll-progress, .back-to-top, .modal-backdrop, .toast, #hero-canvas, .hero-cta, .cta-banner {
-        display: none !important;
-      }
-      .reveal { opacity: 1 !important; transform: none !important; }
-      body { font-size: 13px; }
+      .hero { padding: 52px 0 58px; }
     }
   </style>
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- TOP UTILITY BAR -->
   <div class="utility-bar">
     <div class="container utility-inner">
       <div class="utility-left">
         <span class="utility-badge"><span class="utility-dot"></span> PCI India · Gavi HSS-3 UP</span>
         <span>Block Chandaus, District Aligarh, Uttar Pradesh</span>
       </div>
-      <div>
-        <a class="utility-link" href="mailto:narendrasolanki113@gmail.com">narendrasolanki113@gmail.com</a>
-      </div>
+      <a class="utility-link" href="mailto:narendrasolanki113@gmail.com">narendrasolanki113@gmail.com</a>
     </div>
   </div>
 
-  <!-- MAIN STICKY NAVIGATION -->
+  <!-- HEADER WITH LINKS TO ALL PAGES -->
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
-      <a href="#home" class="brand">
+      <a href="index.html" class="brand">
         <span class="brand-monogram">NK</span>
         <span class="brand-text">
           <span class="brand-name">Narendra Kumar</span>
@@ -1484,14 +455,10 @@
 
       <nav>
         <ul class="nav-links" id="navLinks">
-          <li><a href="#home" class="active" data-en="Home" data-hi="Home">Home</a></li>
-          <li><a href="#profile" data-en="Profile" data-hi="Profile">Profile</a></li>
-          <li><a href="#expertise" data-en="Expertise" data-hi="Expertise">Expertise</a></li>
-          <li><a href="#experience" data-en="Experience" data-hi="Experience">Experience</a></li>
-          <li><a href="#responsibilities" data-en="Field Work" data-hi="Field Work">Field Work</a></li>
-          <li><a href="#credentials" data-en="Education" data-hi="Education">Education</a></li>
-          <li><a href="#gallery" data-en="Gallery" data-hi="Gallery">Gallery</a></li>
-          <li><a href="#contact" data-en="Contact" data-hi="Contact">Contact</a></li>
+          <li><a href="index.html" class="active" data-en="Home" data-hi="Home">Home</a></li>
+          <li><a href="experience.html" data-en="Experience" data-hi="Experience">Experience</a></li>
+          <li><a href="gallery.html" data-en="Gallery" data-hi="Gallery">Gallery</a></li>
+          <li><a href="contact.html" data-en="Contact" data-hi="Contact">Contact</a></li>
         </ul>
       </nav>
 
@@ -1506,14 +473,14 @@
   </header>
 
   <main>
-    <!-- ==================== 1. HERO ==================== -->
+    <!-- 1. HERO WITH REAL PHOTO AT TOP -->
     <section class="hero" id="home">
       <canvas id="hero-canvas" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div>
           <div class="hero-badge">
             <span class="pulse-dot"></span>
-            <span data-en="Official Portfolio · Updated 2026" data-hi="Official Portfolio · Updated 2026">Official Portfolio · Updated 2026</span>
+            <span data-en="PCI India · Gavi HSS-3 UP · Updated 2026" data-hi="PCI India · Gavi HSS-3 UP · Updated 2026">PCI India · Gavi HSS-3 UP · Updated 2026</span>
           </div>
           <h1>Narendra Kumar</h1>
           <div class="typing-line">
@@ -1526,657 +493,265 @@
 
           <div class="hero-meta-row">
             <span class="hero-meta-pill">📍 Chandaus, Aligarh, U.P.</span>
-            <span class="hero-meta-pill">🏢 PCI India (Gavi HSS-3 UP)</span>
+            <span class="hero-meta-pill">🏢 PCI India</span>
             <span class="hero-meta-pill">🎓 M.A. Political Science</span>
           </div>
 
           <div class="hero-cta">
-            <a href="#experience" class="btn btn-primary" data-en="View Career Journey" data-hi="Career Journey Dekhein">View Career Journey</a>
-            <button type="button" class="btn btn-outline" id="openSummaryBtn" data-en="Quick Profile Card" data-hi="Quick Profile Card">Quick Profile Card</button>
-            <a href="#gallery" class="btn btn-ghost" data-en="Photo Gallery" data-hi="Photo Gallery">Photo Gallery</a>
+            <a href="experience.html" class="btn btn-primary" data-en="Full Experience" data-hi="Pura Experience">Full Experience</a>
+            <a href="gallery.html" class="btn btn-teal" data-en="Photo Gallery" data-hi="Photo Gallery">Photo Gallery</a>
+            <a href="contact.html" class="btn btn-outline" data-en="Contact" data-hi="Sampark Karein">Contact</a>
           </div>
         </div>
 
-        <div class="hero-card-wrap">
-          <div class="hero-profile-card">
-            <div class="portrait-frame">
-              <!-- Baad me real photo lagane ke liye niche wale div ki jagah:
-                   <img src="images/profile.jpg" alt="Narendra Kumar - Block Coordinator, PCI India" /> -->
+        <div class="hero-profile-card">
+          <div class="portrait-frame">
+            <!-- Father's Photo: Upload as images/profile.jpg on GitHub -->
+            <img src="images/profile.jpg" alt="Narendra Kumar - Block Coordinator, PCI India, Chandaus Aligarh" onerror="this.style.display='none';" />
+            <div class="portrait-fallback">
               <div class="portrait-initials">NK</div>
-              <strong style="font-size:1.22rem;">Narendra Kumar</strong>
-              <span style="font-size:0.9rem;opacity:0.92;margin-top:4px;">Block Coordinator · PCI India</span>
-              <span style="font-size:0.8rem;opacity:0.8;margin-top:3px;">Gavi HSS-3 UP · Chandaus, Aligarh</span>
+              <strong style="font-size:1.2rem;">Narendra Kumar</strong>
+              <span style="font-size:0.86rem;opacity:0.9;margin-top:4px;">Block Coordinator · PCI India</span>
             </div>
-            <div class="profile-card-footer">
-              <div class="mini-kv">
-                <span data-en="Current Role" data-hi="Current Role">Current Role</span>
-                <strong>Block Coordinator</strong>
-              </div>
-              <div class="mini-kv">
-                <span data-en="Since" data-hi="Shuruaat">Since</span>
-                <strong>Feb 2026 – Present</strong>
-              </div>
-              <div class="mini-kv">
-                <span data-en="Field Start" data-hi="Field Start">Field Start</span>
-                <strong>2006 (Agra)</strong>
-              </div>
-              <div class="mini-kv">
-                <span data-en="Languages" data-hi="Languages">Languages</span>
-                <strong>Hindi, English</strong>
-              </div>
-            </div>
+          </div>
+          <div class="profile-card-footer">
+            <div class="mini-kv"><span>Current Role</span><strong>Block Coordinator</strong></div>
+            <div class="mini-kv"><span>Since</span><strong>Feb 2026 – Present</strong></div>
+            <div class="mini-kv"><span>Field Start</span><strong>2006 (Agra)</strong></div>
+            <div class="mini-kv"><span>Languages</span><strong>Hindi, English</strong></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 2. ANIMATED METRICS ==================== -->
+    <!-- 2. ANIMATED METRICS -->
     <section class="section">
       <div class="container">
         <div class="grid-4 reveal">
           <div class="stat-card">
             <div class="stat-value" data-count="20" data-suffix="+ Yrs">20+ Yrs</div>
-            <div class="stat-label" data-en="Active in Community & Public Health Since 2006" data-hi="2006 Se Community Health Field Me">Active in Community &amp; Public Health Since 2006</div>
+            <div class="stat-label" data-en="Active in Community Health Since 2006" data-hi="2006 Se Community Health Field Me">Active in Community Health Since 2006</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" data-count="4" data-suffix=" Org.">4 Org.</div>
-            <div class="stat-label" data-en="PCI India, EAII Advisors, Janani & NIRPHAD" data-hi="PCI India, EAII Advisors, Janani aur NIRPHAD">PCI India, EAII Advisors, Janani &amp; NIRPHAD</div>
+            <div class="stat-label">PCI India, EAII, Janani &amp; NIRPHAD</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" data-count="9" data-suffix="+ Yrs">9+ Yrs</div>
-            <div class="stat-label" data-en="Family Planning Role at Janani, Aligarh" data-hi="Janani Organisation, Aligarh Me Seva">Family Planning Role at Janani, Aligarh</div>
+            <div class="stat-label">Janani Organisation, Aligarh</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" data-count="2" data-suffix=" Dist.">2 Dist.</div>
-            <div class="stat-label" data-en="Field Footprint Across Aligarh & Agra, U.P." data-hi="Aligarh aur Agra (U.P.) Me Field Anubhav">Field Footprint Across Aligarh &amp; Agra, U.P.</div>
+            <div class="stat-value" data-count="2005" data-prefix="M.A. ">M.A. 2005</div>
+            <div class="stat-label">Political Science, Agra University</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 3. EXECUTIVE PROFILE ==================== -->
-    <section class="section section-alt" id="profile">
+    <!-- 3. PROFILE SNAPSHOT -->
+    <section class="section section-alt">
       <div class="container">
         <div class="grid-asymmetric reveal">
           <div>
-            <span class="eyebrow" data-en="Executive Profile" data-hi="Executive Profile">Executive Profile</span>
-            <h2 style="font-size:clamp(1.6rem,3vw,2.15rem);color:var(--navy);margin-bottom:14px;" data-en="Dedicated to Community Health, Awareness & Grassroots Coordination" data-hi="Community Health, Jagrukta aur Grassroots Coordination ke Liye Samarpit">
-              Dedicated to Community Health, Awareness &amp; Grassroots Coordination
-            </h2>
-            <p style="margin-bottom:14px;" data-en="Narendra Kumar is currently working as Block Coordinator with PCI India under the Gavi HSS-3 UP project in Chandaus block, Aligarh district, Uttar Pradesh (since February 2026). Previously within the same initiative, he served as Cluster Coordinator in Atrauli, Aligarh from 9 June 2025 to January 2026." data-hi="Narendra Kumar is samay PCI India ke Gavi HSS-3 UP project me Block Coordinator ke roop me Chandaus block, Aligarh (Uttar Pradesh) me karya kar rahe hain (Feb 2026 se). Isse pehle isi project me 9 June 2025 se Jan 2026 tak Atrauli, Aligarh me Cluster Coordinator rahe.">
-              Narendra Kumar is currently working as Block Coordinator with PCI India under the Gavi HSS-3 UP project in Chandaus block, Aligarh district, Uttar Pradesh (since February 2026). Previously within the same initiative, he served as Cluster Coordinator in Atrauli, Aligarh from 9 June 2025 to January 2026.
+            <span class="eyebrow">Executive Profile</span>
+            <h2 style="font-size:clamp(1.6rem,3vw,2.15rem);color:var(--navy);margin-bottom:14px;" data-en="Bridging Communities & Public Health Programs" data-hi="Community aur Public Health Programs ke Beech Setu">Bridging Communities &amp; Public Health Programs</h2>
+            <p style="margin-bottom:14px;" data-en="Narendra Kumar is currently serving as Block Coordinator at PCI India under the Gavi HSS-3 UP project in Chandaus block, Aligarh, Uttar Pradesh (since February 2026). Previously in the same project, he served as Cluster Coordinator in Atrauli, Aligarh from 9 June 2025 to January 2026." data-hi="Narendra Kumar is samay PCI India ke Gavi HSS-3 UP project me Block Coordinator ke roop me Chandaus, Aligarh (Uttar Pradesh) me karya kar rahe hain (Feb 2026 se). Isse pehle isi project me June 2025 se Jan 2026 tak Atrauli me Cluster Coordinator rahe.">
+              Narendra Kumar is currently serving as Block Coordinator at PCI India under the Gavi HSS-3 UP project in Chandaus block, Aligarh, Uttar Pradesh (since February 2026). Previously in the same project, he served as Cluster Coordinator in Atrauli, Aligarh from 9 June 2025 to January 2026.
             </p>
-            <p style="margin-bottom:14px;" data-en="Beginning his professional journey in 2006 as a Community Health Supervisor (CHS) in Agra under the SIFSA project, he progressed into urban outreach leadership under the Urban Health Initiative (UHI) and spent more than nine years as a Client Service Officer with Janani Organisation’s Family Planning Project in Aligarh." data-hi="2006 me Agra ke SIFSA project me Community Health Supervisor (CHS) ke roop me apna career shuru karke, unhone Urban Health Initiative (UHI) me Outreach Coordinator ke taur par kaam kiya aur Janani Organisation ke Family Planning Project (Aligarh) me 9 saal se adhik samay tak seva di.">
-              Beginning his professional journey in 2006 as a Community Health Supervisor (CHS) in Agra under the SIFSA project, he progressed into urban outreach leadership under the Urban Health Initiative (UHI) and spent more than nine years as a Client Service Officer with Janani Organisation’s Family Planning Project in Aligarh.
+            <p data-en="From household mapping and family planning counselling to mentoring Peer Educators and coordinating with ANM, ASHA, and AWW workers, his career reflects sustained commitment to grassroots public health." data-hi="Ghar-ghar mapping aur family planning counselling se lekar Peer Educators ko guide karne aur ANM, ASHA, AWW workers ke saath coordination tak, unka career grassroots public health ko samarpit raha hai.">
+              From household mapping and family planning counselling to mentoring Peer Educators and coordinating with ANM, ASHA, and AWW workers, his career reflects sustained commitment to grassroots public health.
             </p>
-            <p data-en="His practical strength lies in direct community dialogue—connecting households, married women (15–49 years), peer educators, and local groups with essential public health services at AWW, PHC, D-type health posts, and RCH centers." data-hi="Unki sabse badi taqat seedha community dialogue hai—parivaron, MWRA (15–49), peer educators aur local groups ko AWW, PHC, D-type health posts aur RCH centers ki sevaon se jodna.">
-              His practical strength lies in direct community dialogue—connecting households, married women (15–49 years), peer educators, and local groups with essential public health services at AWW, PHC, D-type health posts, and RCH centers.
-            </p>
+            <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;">
+              <button type="button" class="btn btn-ghost" id="openSummaryBtn">Quick Profile Summary</button>
+              <a href="experience.html" class="btn btn-outline">Read Full Career →</a>
+            </div>
           </div>
 
           <div class="card" style="border-top:4px solid var(--navy);">
-            <h3 style="margin-bottom:16px;" data-en="Current Posting Snapshot" data-hi="Current Posting Snapshot">Current Posting Snapshot</h3>
+            <h3 style="margin-bottom:14px;">Current Posting Snapshot</h3>
             <div class="kv-list">
-              <div class="kv-row"><span>Full Name</span><strong>Narendra Kumar</strong></div>
+              <div class="kv-row"><span>Name</span><strong>Narendra Kumar</strong></div>
               <div class="kv-row"><span>Designation</span><strong>Block Coordinator</strong></div>
               <div class="kv-row"><span>Organization</span><strong>PCI India</strong></div>
               <div class="kv-row"><span>Project</span><strong>Gavi HSS-3 UP</strong></div>
               <div class="kv-row"><span>Block</span><strong>Chandaus</strong></div>
-              <div class="kv-row"><span>District</span><strong>Aligarh</strong></div>
-              <div class="kv-row"><span>State</span><strong>Uttar Pradesh, India</strong></div>
-              <div class="kv-row"><span>Current Role Since</span><strong>February 2026</strong></div>
+              <div class="kv-row"><span>District</span><strong>Aligarh, U.P.</strong></div>
+              <div class="kv-row"><span>Since</span><strong>February 2026</strong></div>
               <div class="kv-row"><span>Prior PCI Role</span><strong>Cluster Coordinator, Atrauli</strong></div>
-              <div class="kv-row"><span>Education</span><strong>M.A. Political Science (2005)</strong></div>
-              <div class="kv-row"><span>Languages</span><strong>Hindi, English</strong></div>
             </div>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- ==================== 4. SIX PILLARS OF EXPERTISE ==================== -->
-    <section class="section" id="expertise">
-      <div class="container">
-        <div class="section-header center reveal">
-          <span class="eyebrow" data-en="Core Expertise" data-hi="Core Expertise">Core Expertise</span>
-          <h2 data-en="Six Pillars of Public Health & Field Execution" data-hi="Public Health aur Field Execution ke 6 Mukhya Stambh">Six Pillars of Public Health &amp; Field Execution</h2>
-          <p data-en="Capabilities built through sustained community mobilization, training, counselling, and program coordination." data-hi="Lagatar community mobilization, training, counselling aur program coordination se viksit kshamtaayein.">Capabilities built through sustained community mobilization, training, counselling, and program coordination.</p>
-        </div>
-
-        <div class="grid-3 reveal">
-          <div class="card">
-            <div class="icon-box">01</div>
-            <h3 data-en="Community Mobilization" data-hi="Community Mobilization">Community Mobilization</h3>
-            <p data-en="Enabling existing and new community groups to discuss barriers to health access and plan practical local solutions together." data-hi="Health access ki rukawaton par charcha karne aur sthaniya samadhan nikalne ke liye community groups ko sakriya karna.">Enabling existing and new community groups to discuss barriers to health access and plan practical local solutions together.</p>
-          </div>
-          <div class="card">
-            <div class="icon-box">02</div>
-            <h3 data-en="Family Planning Counselling" data-hi="Family Planning Counselling">Family Planning Counselling</h3>
-            <p data-en="Providing clear one-on-one information on available methods, supplies, timings, locations, costs, and eligibility for free services." data-hi="Available methods, samay, sthan, lagat aur muft sevaon ki yogyata ke baare me vyaktigat counselling dena.">Providing clear one-on-one information on available methods, supplies, timings, locations, costs, and eligibility for free services.</p>
-          </div>
-          <div class="card">
-            <div class="icon-box">03</div>
-            <h3 data-en="Reproductive & Child Health" data-hi="Reproductive aur Child Health">Reproductive &amp; Child Health</h3>
-            <p data-en="Promoting timely awareness on antenatal care, birth preparation, safe delivery, immunization, infant nutrition, and child illness care." data-hi="Antenatal care, safe delivery, immunization, child nutrition aur shishu dekhbhal par jagrukta badhana.">Promoting timely awareness on antenatal care, birth preparation, safe delivery, immunization, infant nutrition, and child illness care.</p>
-          </div>
-          <div class="card">
-            <div class="icon-box">04</div>
-            <h3 data-en="Participatory Training" data-hi="Participatory Training">Participatory Training</h3>
-            <p data-en="Building capacity of Peer Educators, community members, and government frontline workers through field visits and constructive feedback." data-hi="Field visits aur feedback ke zariye Peer Educators, community members aur frontline workers ki kshamta badhana.">Building capacity of Peer Educators, community members, and government frontline workers through field visits and constructive feedback.</p>
-          </div>
-          <div class="card">
-            <div class="icon-box">05</div>
-            <h3 data-en="Mapping & Outreach" data-hi="Mapping aur Outreach">Mapping &amp; Outreach</h3>
-            <p data-en="Guiding household listing, slum mapping, baseline data collection, and periodic updates of married women aged 15–49 years." data-hi="Household listing, slum mapping, baseline data collection aur MWRA (15–49 saal) ke niyamit update ka margdarshan.">Guiding household listing, slum mapping, baseline data collection, and periodic updates of married women aged 15–49 years.</p>
-          </div>
-          <div class="card">
-            <div class="icon-box">06</div>
-            <h3 data-en="Linkage & Monthly Reporting" data-hi="Linkage aur Monthly Reporting">Linkage &amp; Monthly Reporting</h3>
-            <p data-en="Coordinating with ANM, ASHA, AWW, PHC, and RCH centers while maintaining registers and accurate monthly reporting data." data-hi="ANM, ASHA, AWW, PHC aur RCH centers ke saath coordination aur sahi monthly reports maintain karna.">Coordinating with ANM, ASHA, AWW, PHC, and RCH centers while maintaining registers and accurate monthly reporting data.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 5. COMPLETE CAREER TIMELINE ==================== -->
-    <section class="section section-alt" id="experience">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow" data-en="Career Journey" data-hi="Career Journey">Career Journey</span>
-          <h2 data-en="Professional Experience Timeline" data-hi="Professional Experience Timeline">Professional Experience Timeline</h2>
-          <p data-en="Complete documented progression combining updated PCI India posting details with historical CV records." data-hi="Updated PCI India posting aur purane CV records ko milakar pura career timeline.">Complete documented progression combining updated PCI India posting details with historical CV records.</p>
-        </div>
-        <div class="timeline reveal">
-          <!-- PCI India - Block Coordinator -->
-          <article class="timeline-item current">
-            <div class="timeline-head">
-              <div class="timeline-role">Block Coordinator</div>
-              <span class="timeline-date">February 2026 – Present</span>
-            </div>
-            <div class="timeline-org">PCI India · Project: Gavi HSS-3 UP · Chandaus, Aligarh, Uttar Pradesh</div>
-            <p data-en="Currently serving at block level in Chandaus, Aligarh under the Gavi HSS-3 UP initiative, leading community outreach coordination, local engagement, and field-level health system support." data-hi="Is samay Gavi HSS-3 UP project ke tahat Chandaus block (Aligarh) me Block Coordinator ke roop me community outreach coordination aur field-level support sambhal rahe hain.">
-              Currently serving at block level in Chandaus, Aligarh under the Gavi HSS-3 UP initiative, leading community outreach coordination, local engagement, and field-level health system support.
-            </p>
-            <div class="timeline-tags">
-              <span class="tag">Current Role</span>
-              <span class="tag">Gavi HSS-3 UP</span>
-              <span class="tag">Block Chandaus</span>
-              <span class="tag">Aligarh</span>
-            </div>
-          </article>
-
-          <!-- PCI India - Cluster Coordinator -->
-          <article class="timeline-item">
-            <div class="timeline-head">
-              <div class="timeline-role">Cluster Coordinator</div>
-              <span class="timeline-date">9 June 2025 – January 2026</span>
-            </div>
-            <div class="timeline-org">PCI India · Project: Gavi HSS-3 UP · Atrauli, Aligarh, Uttar Pradesh</div>
-            <p data-en="Joined PCI India on 9 June 2025 as Cluster Coordinator in Atrauli under Gavi HSS-3 UP prior to transitioning to the Block Coordinator posting in Chandaus." data-hi="9 June 2025 ko Gavi HSS-3 UP ke tahat Atrauli (Aligarh) me Cluster Coordinator ke roop me PCI India join kiya, jiske baad Chandaus me Block Coordinator bane.">
-              Joined PCI India on 9 June 2025 as Cluster Coordinator in Atrauli under Gavi HSS-3 UP prior to transitioning to the Block Coordinator posting in Chandaus.
-            </p>
-            <div class="timeline-tags">
-              <span class="tag">PCI India</span>
-              <span class="tag">Cluster Level</span>
-              <span class="tag">Atrauli</span>
-            </div>
-          </article>
-
-          <!-- EAII Advisors -->
-          <article class="timeline-item">
-            <div class="timeline-head">
-              <div class="timeline-role" data-en="Project Assignment (2 Rounds)" data-hi="Project Assignment (2 Rounds)">Project Assignment (2 Rounds)</div>
-              <span class="timeline-date">August 2024 &amp; February 2025</span>
-            </div>
-            <div class="timeline-org">EAII Advisors Private Limited</div>
-            <p data-en="Contributed to two project rounds conducted in August 2024 and February 2025. (Specific designation and detailed scope from this assignment are not listed in the previous CV.)" data-hi="August 2024 aur February 2025 me hue 2 project rounds me kaam kiya. (Purane CV me is assignment ka alag designation uplabdh nahi hai.)">
-              Contributed to two project rounds conducted in August 2024 and February 2025. (Specific designation and detailed scope from this assignment are not listed in the previous CV.)
-            </p>
-            <div class="timeline-tags">
-              <span class="tag">2 Rounds</span>
-              <span class="tag">EAII Advisors</span>
-            </div>
-          </article>
-
-          <!-- Janani Organisation -->
-          <article class="timeline-item">
-            <div class="timeline-head">
-              <div class="timeline-role">Client Service Officer</div>
-              <span class="timeline-date">24 April 2015 – 25 June 2024</span>
-            </div>
-            <div class="timeline-org">Janani Organisation · Family Planning Project · Aligarh</div>
-            <p data-en="Completed over nine years supporting family planning awareness, client counselling, service linkage, and community outreach across Aligarh district." data-hi="Aligarh jile me 9 saal se zyada samay tak family planning awareness, client counselling, service linkage aur community outreach ko support kiya.">
-              Completed over nine years supporting family planning awareness, client counselling, service linkage, and community outreach across Aligarh district.
-            </p>
-            <div class="timeline-tags">
-              <span class="tag">9+ Years Tenure</span>
-              <span class="tag">Family Planning</span>
-              <span class="tag">Aligarh</span>
-            </div>
-          </article>
-
-          <!-- NIRPHAD UHI -->
-          <article class="timeline-item">
-            <div class="timeline-head">
-              <div class="timeline-role">Outreach Coordinator</div>
-              <span class="timeline-date">April 2011 – 31 March 2015</span>
-            </div>
-            <div class="timeline-org">NIRPHAD Organisation · Urban Health Initiative (UHI) · Agra</div>
-            <p data-en="Led urban slum outreach, household mapping, Peer Educator mentoring, community group facilitation, and linkage with AWW, PHC, D-type health posts, and RCH centers." data-hi="Urban slum outreach, household mapping, Peer Educator mentoring, community groups aur AWW/PHC/RCH centers ke saath linkage sambhala.">
-              Led urban slum outreach, household mapping, Peer Educator mentoring, community group facilitation, and linkage with AWW, PHC, D-type health posts, and RCH centers.
-            </p>
-            <div class="timeline-tags">
-              <span class="tag">Urban Health Initiative</span>
-              <span class="tag">Agra</span>
-              <span class="tag">Peer Educators</span>
-            </div>
-          </article>
-
-          <!-- NIRPHAD SIFSA -->
-          <article class="timeline-item">
-            <div class="timeline-head">
-              <div class="timeline-role">Community Health Supervisor (CHS)</div>
-              <span class="timeline-date">2006 – 2008</span>
-            </div>
-            <div class="timeline-org">NIRPHAD Organisation · SIFSA Project · Agra</div>
-            <p data-en="Supervised grassroots community health activities and awareness efforts under the SIFSA project in Agra, establishing the foundation of his public health career." data-hi="Agra ke SIFSA project me grassroots community health activities aur awareness ka supervision karke public health career ki neev rakhi.">
-              Supervised grassroots community health activities and awareness efforts under the SIFSA project in Agra, establishing the foundation of his public health career.
-            </p>
-            <div class="timeline-tags">
-              <span class="tag">SIFSA Project</span>
-              <span class="tag">Agra</span>
-              <span class="tag">Field Supervision</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 6. INTERACTIVE FIELD WORK TABS ==================== -->
-    <section class="section" id="responsibilities">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow" data-en="Field Operations" data-hi="Field Operations">Field Operations</span>
-          <h2 data-en="Detailed Responsibilities & Health Topics" data-hi="Zimmedariyan aur Health Topics (Interactive View)">Detailed Responsibilities &amp; Health Topics</h2>
-          <p data-en="Select a tab below to explore documented duties across household outreach, UHI health topics, and capacity building." data-hi="Niche diye tabs par click karke household outreach, UHI health topics aur capacity building ki details dekhein.">Select a tab below to explore documented duties across household outreach, UHI health topics, and capacity building.</p>
-        </div>
-
-        <div class="tabs-nav reveal">
-          <button class="tab-btn active" data-tab="tab-outreach" data-en="Household Outreach & Mapping" data-hi="Household Outreach aur Mapping">Household Outreach &amp; Mapping</button>
-          <button class="tab-btn" data-tab="tab-uhi" data-en="UHI & RCH Health Topics" data-hi="UHI aur RCH Health Topics">UHI &amp; RCH Health Topics</button>
-          <button class="tab-btn" data-tab="tab-capacity" data-en="Groups, Training & Reporting" data-hi="Groups, Training aur Reporting">Groups, Training &amp; Reporting</button>
-        </div>
-
-        <div class="tab-panel active reveal" id="tab-outreach">
-          <h3 style="color:var(--navy);margin-bottom:16px;" data-en="Household Mapping & Counselling Duties" data-hi="Household Mapping aur Counselling">Household Mapping &amp; Counselling Duties</h3>
-          <ul class="check-list cols-2">
-            <li>Map and list all married women aged 15–49 years (MWRA) in the assigned operational area.</li>
-            <li>Visit each woman or couple at least once every 3 months to check health or family planning needs.</li>
-            <li>Provide one-on-one information and counselling about available services and supplies.</li>
-            <li>Share accurate details on costs, timings, service locations, and eligibility for free services or reimbursements.</li>
-            <li>Guide families on how, when, and where to access services at AWW, PHC, D-type health posts, and RCH centers.</li>
-            <li>Guide Peer Educators (PE) to conduct slum mapping, house listing, baseline data collection, and periodic updates.</li>
-          </ul>
-        </div>
-
-        <div class="tab-panel" id="tab-uhi">
-          <h3 style="color:var(--navy);margin-bottom:16px;" data-en="Key Topics Covered Under Urban Health Initiative (UHI)" data-hi="Urban Health Initiative (UHI) ke Mukhya Vishay">Key Topics Covered Under Urban Health Initiative (UHI)</h3>
-          <ul class="check-list cols-2">
-            <li>Timely utilization of family planning services and informed method choice.</li>
-            <li>Household sanitation and personal hygiene awareness.</li>
-            <li>Infant and child nutrition practices.</li>
-            <li>Routine immunization awareness and linkage.</li>
-            <li>Antenatal care (ANC) and birth preparedness.</li>
-            <li>Safe delivery awareness, care of young children, and illness management.</li>
-          </ul>
-        </div>
-
-        <div class="tab-panel" id="tab-capacity">
-          <h3 style="color:var(--navy);margin-bottom:16px;" data-en="Community Mobilization, Capacity Building & Reporting" data-hi="Community Mobilization, Training aur Reporting">Community Mobilization, Capacity Building &amp; Reporting</h3>
-          <ul class="check-list cols-2">
-            <li>Maintain a register of married women (15–49) and their current family planning and health practices.</li>
-            <li>Provide verified data for monthly program reporting.</li>
-            <li>Attend monthly meetings and continuing education opportunities scheduled by the NGO.</li>
-            <li>Take a lead role in preparatory activities such as stakeholder consultations on social sanitation.</li>
-            <li>Build linkage between Peer Educators and communities through meetings and outreach activities.</li>
-            <li>Develop capacity of Peer Educators, community members, and government frontline staff (ANM, ASHA, AWW) through visits and feedback.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 7. 4-STEP FIELD METHODOLOGY ==================== -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header center reveal">
-          <span class="eyebrow" data-en="Work Process" data-hi="Kaam Karne ka Tareeka">Work Process</span>
-          <h2 data-en="Structured 4-Step Outreach Methodology" data-hi="Outreach ka 4-Step Process">Structured 4-Step Outreach Methodology</h2>
-        </div>
-        <div class="grid-4 reveal">
-          <div class="process-card">
-            <div class="step-number">01</div>
-            <h3 style="color:var(--navy);margin-bottom:8px;">Identify &amp; Map</h3>
-            <p style="font-size:0.9rem;">Household listing and baseline mapping to identify married women (15–49) and local service gaps.</p>
-          </div>
-          <div class="process-card">
-            <div class="step-number">02</div>
-            <h3 style="color:var(--navy);margin-bottom:8px;">Counsel &amp; Guide</h3>
-            <p style="font-size:0.9rem;">Quarterly visits offering clear guidance on family planning, RCH, immunization, and local centers.</p>
-          </div>
-          <div class="process-card">
-            <div class="step-number">03</div>
-            <h3 style="color:var(--navy);margin-bottom:8px;">Mobilize &amp; Link</h3>
-            <p style="font-size:0.9rem;">Enabling community groups and Peer Educators to coordinate smoothly with ANM, ASHA, and AWW staff.</p>
-          </div>
-          <div class="process-card">
-            <div class="step-number">04</div>
-            <h3 style="color:var(--navy);margin-bottom:8px;">Track &amp; Report</h3>
-            <p style="font-size:0.9rem;">Register maintenance, feedback review, and timely monthly reporting for continuous improvement.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 8. STAKEHOLDER NETWORK (NAVY BAND) ==================== -->
-    <section class="section section-navy">
-      <div class="container">
-        <div class="section-header center reveal">
-          <span class="eyebrow" data-en="Stakeholder Ecosystem" data-hi="Stakeholder Ecosystem">Stakeholder Ecosystem</span>
-          <h2 data-en="Community Groups & Frontline Health Linkages" data-hi="Community Groups aur Frontline Health Linkages">Community Groups &amp; Frontline Health Linkages</h2>
-          <p data-en="Supporting inclusive dialogue across families, local committees, peer educators, and public health staff." data-hi="Parivaron, local committees, peer educators aur public health staff ke beech majboot samanvay.">Supporting inclusive dialogue across families, local committees, peer educators, and public health staff.</p>
-        </div>
-        <div class="grid-3 reveal">
-          <div class="stakeholder-card">
-            <h4>Women’s &amp; Mother-in-Law Groups</h4>
-            <p>Facilitating open conversations on maternal health, family planning, and household support.</p>
-          </div>
-          <div class="stakeholder-card">
-            <h4>Mahila Arogya Samiti (MAS)</h4>
-            <p>Strengthening mothers’ health committees to advocate for accessible, quality services.</p>
-          </div>
-          <div class="stakeholder-card">
-            <h4>Self-Help &amp; Savings Groups</h4>
-            <p>Connecting group networks with timely health information and service referrals.</p>
-          </div>
-          <div class="stakeholder-card">
-            <h4>Youth Clubs &amp; Men’s Groups</h4>
-            <p>Expanding community engagement beyond women’s groups to build shared awareness.</p>
-          </div>
-          <div class="stakeholder-card">
-            <h4>Occupational &amp; Tannery Groups</h4>
-            <p>Reaching working groups with targeted community health awareness in urban areas.</p>
-          </div>
-          <div class="stakeholder-card">
-            <h4>ANM, ASHA, AWW &amp; Peer Educators</h4>
-            <p>Strengthening frontline capacity and linkages with PHC, D-type posts, and RCH centers.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ==================== 9. EDUCATION, TRAININGS & SKILLS ==================== -->
-    <section class="section" id="credentials">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow" data-en="Credentials" data-hi="Shiksha aur Trainings">Credentials</span>
-          <h2 data-en="Education, Trainings & Core Strengths" data-hi="Shiksha, Trainings aur Strengths">Education, Trainings &amp; Core Strengths</h2>
-        </div>
-
-        <div class="grid-2 reveal" style="margin-bottom:28px;">
-          <div class="card" style="border-top:4px solid var(--navy);">
-            <div class="icon-box">ED</div>
-            <h3 data-en="Educational Qualifications" data-hi="Shiksha (Education)">Educational Qualifications</h3>
-            <div class="kv-list" style="margin-top:14px;">
-              <div class="kv-row">
-                <span><strong>Master of Arts (M.A.)</strong><br />Political Science — Agra University, Agra</span>
-                <strong>2005</strong>
-              </div>
-              <div class="kv-row">
-                <span><strong>Graduation</strong><br />Agra University, Agra</span>
-                <strong>2002</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="card" style="border-top:4px solid var(--teal);">
-            <div class="icon-box">TR</div>
-            <h3 data-en="Trainings & Workshops Attended" data-hi="Trainings aur Workshops">Trainings &amp; Workshops Attended</h3>
-            <div class="kv-list" style="margin-top:14px;">
-              <div class="kv-row">
-                <span><strong>Five-Day Training</strong><br />Family Planning Issues</span>
-                <strong>Dec 2006</strong>
-              </div>
-              <div class="kv-row">
-                <span><strong>Three-Day Trainings</strong><br />Family Planning Methods</span>
-                <strong>2011 – 2012</strong>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card reveal">
-          <h3 style="margin-bottom:14px;" data-en="Professional Skills & Personal Attributes" data-hi="Skills aur Personal Attributes">Professional Skills &amp; Personal Attributes</h3>
-          <div class="chip-wrap">
-            <span class="chip">Community Mobilization</span>
-            <span class="chip">Participatory Training</span>
-            <span class="chip">Reproductive &amp; Child Health (RCH)</span>
-            <span class="chip">Family Planning</span>
-            <span class="chip">Community Outreach</span>
-            <span class="chip">Community Engagement</span>
-            <span class="chip">Health Awareness Activities</span>
-            <span class="chip">Teamwork</span>
-            <span class="chip">Positive Attitude</span>
-            <span class="chip">Communication Skills</span>
-            <span class="chip">Determination</span>
-            <span class="chip">Good Understanding</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 10. FILTERABLE PHOTO GALLERY ==================== -->
-    <section class="section section-alt" id="gallery">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow" data-en="Visual Archive" data-hi="Photo Archive">Visual Archive</span>
-          <h2 data-en="Field Work & Program Photo Gallery" data-hi="Field Work aur Program Photo Gallery">Field Work &amp; Program Photo Gallery</h2>
-          <p data-en="Ready-to-use slots organized by category. Upload photos later into the images/ folder and replace the placeholder tags." data-hi="Category-wise ready photo slots. Baad me images/ folder me photos daal kar easily update kar sakte hain.">Ready-to-use slots organized by category. Upload photos later into the <code>images/</code> folder and replace the placeholder tags.</p>
-        </div>
-
-        <div class="filter-bar reveal">
-          <button class="filter-btn active" data-filter="all" data-en="All" data-hi="Sabhi">All</button>
-          <button class="filter-btn" data-filter="field" data-en="Field Work" data-hi="Field Work">Field Work</button>
-          <button class="filter-btn" data-filter="training" data-en="Training & Workshops" data-hi="Training & Workshops">Training &amp; Workshops</button>
-          <button class="filter-btn" data-filter="events" data-en="Events & Meetings" data-hi="Events & Meetings">Events &amp; Meetings</button>
-        </div>
-
-        <div class="grid-3 reveal">
-          <div class="gallery-item" data-category="field">
-            <div class="gallery-thumb"><strong>Photo Slot 1</strong><span style="font-size:0.8rem;margin-top:6px;">images/field-1.jpg</span></div>
-            <div class="gallery-caption"><h4>Community Outreach Session</h4><span>Field Work</span></div>
-          </div>
-          <div class="gallery-item" data-category="field">
-            <div class="gallery-thumb"><strong>Photo Slot 2</strong><span style="font-size:0.8rem;margin-top:6px;">images/field-2.jpg</span></div>
-            <div class="gallery-caption"><h4>Household Visit &amp; Counselling</h4><span>Field Work</span></div>
-          </div>
-          <div class="gallery-item" data-category="training">
-            <div class="gallery-thumb"><strong>Photo Slot 3</strong><span style="font-size:0.8rem;margin-top:6px;">images/training-1.jpg</span></div>
-            <div class="gallery-caption"><h4>Participatory Training Workshop</h4><span>Training &amp; Workshops</span></div>
-          </div>
-          <div class="gallery-item" data-category="training">
-            <div class="gallery-thumb"><strong>Photo Slot 4</strong><span style="font-size:0.8rem;margin-top:6px;">images/training-2.jpg</span></div>
-            <div class="gallery-caption"><h4>Frontline Worker Coordination</h4><span>Training &amp; Workshops</span></div>
-          </div>
-          <div class="gallery-item" data-category="events">
-            <div class="gallery-thumb"><strong>Photo Slot 5</strong><span style="font-size:0.8rem;margin-top:6px;">images/event-1.jpg</span></div>
-            <div class="gallery-caption"><h4>Block Level Review Meeting</h4><span>Events &amp; Meetings</span></div>
-          </div>
-          <div class="gallery-item" data-category="events">
-            <div class="gallery-thumb"><strong>Photo Slot 6</strong><span style="font-size:0.8rem;margin-top:6px;">images/event-2.jpg</span></div>
-            <div class="gallery-caption"><h4>Health Awareness Activity</h4><span>Events &amp; Meetings</span></div>
-          </div>
-        </div>
-
-        <div class="note-box reveal">
-          <strong>Photo Upload Tip:</strong> Apni images GitHub ke <code>images/</code> folder me upload karein aur kisi bhi <code>.gallery-thumb</code> div ke andar ye lagayein:
-          <code>&lt;img src="images/field-1.jpg" alt="Narendra Kumar - Community Outreach" /&gt;</code>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 11. FAQ ACCORDION ==================== -->
+    <!-- 4. SIX PILLARS -->
     <section class="section">
       <div class="container">
         <div class="section-header center reveal">
-          <span class="eyebrow" data-en="Quick Information" data-hi="Quick Jankari">Quick Information</span>
-          <h2 data-en="Frequently Asked Questions" data-hi="Aksar Puche Jane Wale Sawal">Frequently Asked Questions</h2>
+          <span class="eyebrow">Core Expertise</span>
+          <h2>Six Pillars of Field Leadership</h2>
         </div>
-
-        <div class="faq-list reveal">
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span data-en="What is Narendra Kumar’s current designation and posting?" data-hi="Narendra Kumar ka current designation aur posting kya hai?">What is Narendra Kumar’s current designation and posting?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                He is currently working as <strong>Block Coordinator</strong> at <strong>PCI India</strong> under the <strong>Gavi HSS-3 UP</strong> project, posted at Block <strong>Chandaus</strong>, District <strong>Aligarh</strong>, Uttar Pradesh (since February 2026).
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span data-en="Which public health domains does he specialize in?" data-hi="Ve kin public health domains me anubhavi hain?">Which public health domains does he specialize in?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                His core expertise spans Community Mobilization, Family Planning, Reproductive &amp; Child Health (RCH), Participatory Training, Community Outreach, Peer Educator mentoring, and coordination with ANM, ASHA, and AWW workers.
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span data-en="Where has he worked prior to Chandaus?" data-hi="Chandaus se pehle unhone kahan kaam kiya hai?">Where has he worked prior to Chandaus?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                Earlier in the same Gavi HSS-3 UP project he worked as Cluster Coordinator at Atrauli, Aligarh (June 2025 – Jan 2026). Prior to that, he worked with EAII Advisors Private Limited (Aug 2024 &amp; Feb 2025), Janani Organisation in Aligarh (2015 – 2024), and NIRPHAD Organisation in Agra (2011 – 2015 &amp; 2006 – 2008).
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span data-en="How can I contact him for professional communication?" data-hi="Professional baat-cheet ke liye sampark kaise karein?">How can I contact him for professional communication?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">
-                You can reach out directly via email at <a href="mailto:narendrasolanki113@gmail.com" style="color:var(--teal-dark);font-weight:700;">narendrasolanki113@gmail.com</a>. Languages supported: Hindi and English.
-              </div>
-            </div>
-          </div>
+        <div class="grid-3 reveal">
+          <div class="card"><div class="icon-box">01</div><h3>Community Mobilization</h3><p>Enabling community groups to discuss barriers and plan local health solutions together.</p></div>
+          <div class="card"><div class="icon-box">02</div><h3>Family Planning</h3><p>Providing clear one-on-one counselling on services, timings, locations, and eligibility.</p></div>
+          <div class="card"><div class="icon-box">03</div><h3>Reproductive &amp; Child Health</h3><p>Awareness on antenatal care, safe delivery, immunization, and infant &amp; child nutrition.</p></div>
+          <div class="card"><div class="icon-box">04</div><h3>Participatory Training</h3><p>Building capacity of Peer Educators, community members, and frontline staff via visits and feedback.</p></div>
+          <div class="card"><div class="icon-box">05</div><h3>Mapping &amp; Outreach</h3><p>Household listing, slum mapping, and periodic updates of married women aged 15–49 years.</p></div>
+          <div class="card"><div class="icon-box">06</div><h3>Linkage &amp; Reporting</h3><p>Coordination with ANM, ASHA, AWW, PHC, and RCH centers with accurate monthly reporting.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 12. CONTACT & CTA ==================== -->
-    <section class="section section-alt" id="contact">
-      <div class="container reveal">
-        <div class="grid-3" style="margin-bottom:36px;">
-          <div class="card">
-            <div class="icon-box">@</div>
-            <h3>Email</h3>
-            <p style="word-break:break-all;"><a href="mailto:narendrasolanki113@gmail.com" style="color:var(--teal-dark);font-weight:700;">narendrasolanki113@gmail.com</a></p>
-            <button type="button" class="btn btn-ghost" id="copyEmailBtn" style="margin-top:12px;padding:8px 14px;font-size:0.82rem;">Copy Email</button>
-          </div>
-          <div class="card">
-            <div class="icon-box">IN</div>
-            <h3>Current Posting</h3>
-            <p>Block: <strong>Chandaus</strong><br />District: <strong>Aligarh</strong><br />Uttar Pradesh, India</p>
-          </div>
-          <div class="card">
-            <div class="icon-box">LG</div>
-            <h3>Languages</h3>
-            <p><strong>Hindi</strong> &amp; <strong>English</strong><br /><span style="color:var(--text-muted);font-size:0.86rem;">Clear communication with field &amp; program teams</span></p>
-          </div>
+    <!-- 5. CAREER TIMELINE PREVIEW -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Career Journey</span>
+          <h2>Professional Experience Timeline</h2>
         </div>
+        <div class="timeline reveal">
+          <article class="timeline-item current">
+            <div class="timeline-head"><div class="timeline-role">Block Coordinator</div><span class="timeline-date">Feb 2026 – Present</span></div>
+            <div class="timeline-org">PCI India · Gavi HSS-3 UP · Chandaus, Aligarh, Uttar Pradesh</div>
+            <p>Leading block-level coordination and community outreach in Chandaus block.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><div class="timeline-role">Cluster Coordinator</div><span class="timeline-date">9 June 2025 – Jan 2026</span></div>
+            <div class="timeline-org">PCI India · Gavi HSS-3 UP · Atrauli, Aligarh, Uttar Pradesh</div>
+            <p>Worked at cluster level in Atrauli prior to transitioning to Chandaus.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><div class="timeline-role">Project Assignment (2 Rounds)</div><span class="timeline-date">Aug 2024 &amp; Feb 2025</span></div>
+            <div class="timeline-org">EAII Advisors Private Limited</div>
+            <p>Participated in two rounds conducted in August 2024 and February 2025.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><div class="timeline-role">Client Service Officer</div><span class="timeline-date">Apr 2015 – Jun 2024</span></div>
+            <div class="timeline-org">Janani Organisation · Family Planning Project · Aligarh</div>
+            <p>Over nine years supporting family planning awareness, counselling, and outreach.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><div class="timeline-role">Outreach Coordinator</div><span class="timeline-date">Apr 2011 – Mar 2015</span></div>
+            <div class="timeline-org">NIRPHAD Organisation · Urban Health Initiative (UHI) · Agra</div>
+            <p>Coordinated slum mapping, Peer Educators, community groups, and AWW/PHC/RCH linkages.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-head"><div class="timeline-role">Community Health Supervisor (CHS)</div><span class="timeline-date">2006 – 2008</span></div>
+            <div class="timeline-org">NIRPHAD Organisation · SIFSA Project · Agra</div>
+            <p>Supervised grassroots community health activities under the SIFSA project.</p>
+          </article>
+        </div>
+        <div style="margin-top:26px;" class="reveal">
+          <a href="experience.html" class="btn btn-primary">See Full Experience &amp; Education →</a>
+        </div>
+      </div>
+    </section>
 
+    <!-- 6. STAKEHOLDER ECOSYSTEM -->
+    <section class="section section-navy">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Grassroots Network</span>
+          <h2>Community Groups &amp; Frontline Linkages</h2>
+        </div>
+        <div class="grid-3 reveal">
+          <div class="stakeholder-card"><h4>Women’s &amp; Mother-in-Law Groups</h4><p>Supporting open family health dialogue.</p></div>
+          <div class="stakeholder-card"><h4>Mahila Arogya Samiti (MAS)</h4><p>Mothers’ health committees advocating for access.</p></div>
+          <div class="stakeholder-card"><h4>Self-Help &amp; Savings Groups</h4><p>Community networks for awareness and referrals.</p></div>
+          <div class="stakeholder-card"><h4>Youth Clubs &amp; Men’s Groups</h4><p>Expanding shared participation in family planning.</p></div>
+          <div class="stakeholder-card"><h4>Peer Educators (PE)</h4><p>Field mapping, listing, and regular guidance.</p></div>
+          <div class="stakeholder-card"><h4>ANM, ASHA, AWW &amp; PHC</h4><p>Frontline government staff coordination.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GALLERY PREVIEW WITH DIRECT LINK -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Field Moments</span>
+          <h2>Photo Gallery Preview</h2>
+        </div>
+        <div class="grid-3 reveal">
+          <a href="gallery.html" class="gallery-preview-card">
+            <div class="gallery-thumb"><strong>Field Work</strong><span style="font-size:0.8rem;margin-top:4px;">images/field-1.jpg</span></div>
+            <div class="gallery-caption"><h4>Community Outreach</h4><span>Open Gallery →</span></div>
+          </a>
+          <a href="gallery.html" class="gallery-preview-card">
+            <div class="gallery-thumb"><strong>Training &amp; Workshops</strong><span style="font-size:0.8rem;margin-top:4px;">images/training-1.jpg</span></div>
+            <div class="gallery-caption"><h4>Participatory Training</h4><span>Open Gallery →</span></div>
+          </a>
+          <a href="gallery.html" class="gallery-preview-card">
+            <div class="gallery-thumb"><strong>Events &amp; Meetings</strong><span style="font-size:0.8rem;margin-top:4px;">images/event-1.jpg</span></div>
+            <div class="gallery-caption"><h4>Block Level Meetings</h4><span>Open Gallery →</span></div>
+          </a>
+        </div>
+        <div style="margin-top:24px;" class="reveal">
+          <a href="gallery.html" class="btn btn-teal">Open Full Photo Gallery →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CTA BANNER -->
+    <section class="section">
+      <div class="container reveal">
         <div class="cta-banner">
-          <h2 data-en="Connect for Community Health & Outreach Collaboration" data-hi="Community Health aur Outreach Collaboration ke Liye Judein">Connect for Community Health &amp; Outreach Collaboration</h2>
-          <p data-en="Reach out directly via email for professional communication, public health discussions, or program-related inquiries." data-hi="Professional communication, public health discussions ya program inquiries ke liye email par sampark karein.">
-            Reach out directly via email for professional communication, public health discussions, or program-related inquiries.
-          </p>
+          <h2>Connect for Community Health &amp; Collaboration</h2>
+          <p>For professional communication, outreach discussions, or program-related inquiries, reach out directly.</p>
           <div class="cta-actions">
-            <a href="mailto:narendrasolanki113@gmail.com" class="btn btn-teal">Send an Email</a>
-            <button type="button" class="btn btn-outline" onclick="window.print()" style="background:#ffffff;border-color:#ffffff;">Print Portfolio Summary</button>
+            <a href="contact.html" class="btn btn-teal">Go to Contact Page</a>
+            <a href="mailto:narendrasolanki113@gmail.com" class="btn btn-outline" style="background:#fff;border-color:#fff;">narendrasolanki113@gmail.com</a>
           </div>
         </div>
       </div>
     </section>
   </main>
-  <!-- ==================== FOOTER ==================== -->
+
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
           <h4>Narendra Kumar</h4>
-          <p style="font-size:0.9rem;color:rgba(255,255,255,0.75);max-width:340px;">
-            Block Coordinator, PCI India (Gavi HSS-3 UP) · Chandaus, Aligarh, Uttar Pradesh. Dedicated to community health, family planning, RCH, and grassroots outreach since 2006.
-          </p>
+          <p style="font-size:0.9rem;color:rgba(255,255,255,0.75);">Block Coordinator, PCI India (Gavi HSS-3 UP) · Chandaus, Aligarh, Uttar Pradesh.</p>
         </div>
         <div class="footer-col">
-          <h4>Navigation</h4>
+          <h4>Pages</h4>
           <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#profile">Executive Profile</a></li>
-            <li><a href="#experience">Career Timeline</a></li>
-            <li><a href="#responsibilities">Field Work &amp; Topics</a></li>
-            <li><a href="#gallery">Photo Gallery</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience &amp; Education</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Contact &amp; Credentials</h4>
+          <h4>Contact</h4>
           <ul>
             <li><a href="mailto:narendrasolanki113@gmail.com">narendrasolanki113@gmail.com</a></li>
-            <li><span>Chandaus, Aligarh, U.P.</span></li>
-            <li><span>M.A. Political Science (2005)</span></li>
             <li><span>Hindi &amp; English</span></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Narendra Kumar. Official Professional Portfolio.</span>
-        <span>Built for GitHub Pages · Authentic Public Health Profile</span>
+        <span>Updated Posting: Block Coordinator, Chandaus, Aligarh</span>
       </div>
     </div>
   </footer>
 
-  <!-- LIGHTBOX / MODAL -->
-  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true">
-    <div class="modal-box">
-      <button class="modal-close" id="lightboxClose" aria-label="Close">×</button>
-      <div id="lightboxContent" style="clear:both;text-align:center;"></div>
-    </div>
-  </div>
-
-  <!-- QUICK PROFILE SUMMARY MODAL -->
+  <!-- QUICK SUMMARY MODAL -->
   <div class="modal-backdrop" id="summaryModal" aria-hidden="true">
     <div class="modal-box">
       <button class="modal-close" id="summaryClose" aria-label="Close">×</button>
       <div style="clear:both;">
-        <h2 style="color:var(--navy);margin-bottom:6px;">Narendra Kumar</h2>
-        <p style="color:var(--teal-dark);font-weight:700;margin-bottom:16px;">Block Coordinator · PCI India (Gavi HSS-3 UP) · Chandaus, Aligarh, U.P.</p>
-        <div class="kv-list" style="margin-bottom:18px;">
+        <h2 style="color:var(--navy);margin-bottom:4px;">Narendra Kumar</h2>
+        <p style="color:var(--teal-dark);font-weight:700;margin-bottom:14px;">Block Coordinator · PCI India (Gavi HSS-3 UP) · Chandaus, Aligarh</p>
+        <div class="kv-list" style="margin-bottom:16px;">
           <div class="kv-row"><span>Current Role</span><strong>Block Coordinator (Feb 2026 – Present)</strong></div>
           <div class="kv-row"><span>Prior PCI Role</span><strong>Cluster Coordinator, Atrauli (Jun 2025 – Jan 2026)</strong></div>
-          <div class="kv-row"><span>EAII Advisors Pvt. Ltd.</span><strong>2 Rounds (Aug 2024 &amp; Feb 2025)</strong></div>
+          <div class="kv-row"><span>EAII Advisors</span><strong>2 Rounds (Aug 2024 &amp; Feb 2025)</strong></div>
           <div class="kv-row"><span>Janani Organisation</span><strong>Client Service Officer, Aligarh (2015 – 2024)</strong></div>
           <div class="kv-row"><span>NIRPHAD (UHI)</span><strong>Outreach Coordinator, Agra (2011 – 2015)</strong></div>
-          <div class="kv-row"><span>NIRPHAD (SIFSA)</span><strong>Community Health Supervisor, Agra (2006 – 2008)</strong></div>
+          <div class="kv-row"><span>NIRPHAD (SIFSA)</span><strong>CHS, Agra (2006 – 2008)</strong></div>
           <div class="kv-row"><span>Education</span><strong>M.A. Political Science (2005), Graduation (2002)</strong></div>
           <div class="kv-row"><span>Email</span><strong>narendrasolanki113@gmail.com</strong></div>
         </div>
@@ -2185,77 +760,41 @@
     </div>
   </div>
 
-  <!-- TOAST & BACK TO TOP -->
-  <div class="toast" id="toast">Email copied to clipboard!</div>
   <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
-  <!-- =====================================================================
-       JAVASCRIPT: INTERACTIONS, ANIMATIONS, CANVAS, TABS, FAQ, MODAL
-       ===================================================================== -->
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      /* 1. Scroll Progress, Sticky Header & Back-to-Top */
       const progressBar = document.getElementById("scrollProgress");
       const header = document.getElementById("siteHeader");
       const backToTop = document.getElementById("backToTop");
-      const sections = document.querySelectorAll("main section[id]");
-      const navItems = document.querySelectorAll("#navLinks a");
 
-      function onScroll() {
+      window.addEventListener("scroll", () => {
         const y = window.scrollY;
         const max = document.documentElement.scrollHeight - window.innerHeight;
-        if (progressBar && max > 0) {
-          progressBar.style.width = `${Math.min(100, (y / max) * 100)}%`;
-        }
-        if (header) header.classList.toggle("scrolled", y > 18);
-        if (backToTop) backToTop.classList.toggle("show", y > 420);
+        if (progressBar && max > 0) progressBar.style.width = `${Math.min(100, (y / max) * 100)}%`;
+        if (header) header.classList.toggle("scrolled", y > 16);
+        if (backToTop) backToTop.classList.toggle("show", y > 400);
+      }, { passive: true });
 
-        let currentId = "home";
-        sections.forEach((sec) => {
-          if (y >= sec.offsetTop - 140) currentId = sec.id;
-        });
-        navItems.forEach((a) => {
-          a.classList.toggle("active", a.getAttribute("href") === `#${currentId}`);
-        });
-      }
+      if (backToTop) backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-
-      if (backToTop) {
-        backToTop.addEventListener("click", () => {
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-      }
-
-      /* 2. Mobile Menu Toggle */
       const menuToggle = document.getElementById("menuToggle");
       const navLinks = document.getElementById("navLinks");
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
-        navLinks.querySelectorAll("a").forEach((link) => {
-          link.addEventListener("click", () => navLinks.classList.remove("open"));
-        });
-      }
+      if (menuToggle && navLinks) menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
 
-      /* 3. EN / Hinglish Language Toggle (localStorage) */
       const langBtns = document.querySelectorAll(".lang-btn");
       const savedLang = localStorage.getItem("nk_portfolio_lang") || "en";
-
       function setLang(lang) {
         document.querySelectorAll("[data-en][data-hi]").forEach((el) => {
-          const text = el.getAttribute(lang === "hi" ? "data-hi" : "data-en");
-          if (text) el.textContent = text;
+          const t = el.getAttribute(lang === "hi" ? "data-hi" : "data-en");
+          if (t) el.textContent = t;
         });
-        langBtns.forEach((btn) => btn.classList.toggle("active", btn.dataset.lang === lang));
-        document.documentElement.lang = lang === "hi" ? "hi-Latn" : "en";
+        langBtns.forEach((b) => b.classList.toggle("active", b.dataset.lang === lang));
         localStorage.setItem("nk_portfolio_lang", lang);
       }
-
-      langBtns.forEach((btn) => btn.addEventListener("click", () => setLang(btn.dataset.lang)));
+      langBtns.forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
       setLang(savedLang);
 
-      /* 4. Typing Animation */
       const typingText = document.getElementById("typingText");
       if (typingText) {
         const phrases = [
@@ -2265,231 +804,98 @@
           "Community Mobilization Leader"
         ];
         let p = 0, c = 0, del = false;
-
-        function typeTick() {
-          const word = phrases[p];
+        function tick() {
+          const w = phrases[p];
           if (!del) {
-            typingText.textContent = word.slice(0, c + 1);
-            c++;
-            if (c === word.length) {
-              del = true;
-              setTimeout(typeTick, 1800);
-              return;
-            }
-            setTimeout(typeTick, 58);
+            typingText.textContent = w.slice(0, ++c);
+            if (c === w.length) { del = true; setTimeout(tick, 1800); return; }
+            setTimeout(tick, 58);
           } else {
-            typingText.textContent = word.slice(0, c - 1);
-            c--;
-            if (c === 0) {
-              del = false;
-              p = (p + 1) % phrases.length;
-              setTimeout(typeTick, 300);
-              return;
-            }
-            setTimeout(typeTick, 32);
+            typingText.textContent = w.slice(0, --c);
+            if (c === 0) { del = false; p = (p + 1) % phrases.length; setTimeout(tick, 300); return; }
+            setTimeout(tick, 32);
           }
         }
-        typeTick();
+        tick();
       }
 
-      /* 5. Scroll Reveal Observer */
       const reveals = document.querySelectorAll(".reveal");
       if ("IntersectionObserver" in window) {
-        const obs = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                obs.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.08 }
-        );
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
+          });
+        }, { threshold: 0.08 });
         reveals.forEach((r) => obs.observe(r));
       } else {
         reveals.forEach((r) => r.classList.add("visible"));
       }
 
-      /* 6. Animated Counters */
       const counters = document.querySelectorAll("[data-count]");
       if ("IntersectionObserver" in window) {
-        const cObs = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (!entry.isIntersecting) return;
-              const el = entry.target;
-              const target = parseInt(el.dataset.count, 10);
-              const suffix = el.dataset.suffix || "";
-              const prefix = el.dataset.prefix || "";
-              let val = 0;
-              const step = Math.max(1, Math.ceil(target / 35));
-              const id = setInterval(() => {
-                val += step;
-                if (val >= target) {
-                  el.textContent = `${prefix}${target}${suffix}`;
-                  clearInterval(id);
-                } else {
-                  el.textContent = `${prefix}${val}${suffix}`;
-                }
-              }, 30);
-              cObs.unobserve(el);
-            });
-          },
-          { threshold: 0.25 }
-        );
+        const cObs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.dataset.count, 10);
+            const suffix = el.dataset.suffix || "";
+            const prefix = el.dataset.prefix || "";
+            let val = 0;
+            const step = Math.max(1, Math.ceil(target / 35));
+            const id = setInterval(() => {
+              val += step;
+              if (val >= target) { el.textContent = `${prefix}${target}${suffix}`; clearInterval(id); }
+              else { el.textContent = `${prefix}${val}${suffix}`; }
+            }, 30);
+            cObs.unobserve(el);
+          });
+        }, { threshold: 0.25 });
         counters.forEach((c) => cObs.observe(c));
       }
 
-      /* 7. Interactive Tabs */
-      const tabBtns = document.querySelectorAll(".tab-btn");
-      const tabPanels = document.querySelectorAll(".tab-panel");
-      tabBtns.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          tabBtns.forEach((b) => b.classList.remove("active"));
-          tabPanels.forEach((p) => p.classList.remove("active"));
-          btn.classList.add("active");
-          const panel = document.getElementById(btn.dataset.tab);
-          if (panel) panel.classList.add("active");
-        });
-      });
-
-      /* 8. Gallery Filter & Lightbox Modal */
-      const filterBtns = document.querySelectorAll(".filter-btn");
-      const galleryItems = document.querySelectorAll(".gallery-item");
-      const lightboxModal = document.getElementById("lightboxModal");
-      const lightboxContent = document.getElementById("lightboxContent");
-      const lightboxClose = document.getElementById("lightboxClose");
-
-      filterBtns.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const f = btn.dataset.filter;
-          filterBtns.forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-          galleryItems.forEach((item) => {
-            item.style.display = f === "all" || item.dataset.category === f ? "block" : "none";
-          });
-        });
-      });
-
-      galleryItems.forEach((item) => {
-        item.addEventListener("click", () => {
-          const img = item.querySelector("img");
-          const title = item.querySelector("h4")?.textContent || "";
-          const cat = item.querySelector(".gallery-caption span")?.textContent || "";
-          if (img) {
-            lightboxContent.innerHTML = `<img src="${img.src}" alt="${img.alt}" style="max-height:65vh;margin:0 auto 14px;border-radius:10px;"><h3 style="color:var(--navy);">${title}</h3><p style="color:var(--text-muted);">${cat}</p>`;
-          } else {
-            lightboxContent.innerHTML = `<div style="padding:36px 16px;"><h3 style="color:var(--navy);margin-bottom:8px;">${title}</h3><p style="color:var(--text-muted);">Photo slot ready — apni image file <code>images/</code> folder me upload karein.</p></div>`;
-          }
-          lightboxModal.classList.add("open");
-        });
-      });
-
-      if (lightboxClose) {
-        lightboxClose.addEventListener("click", () => lightboxModal.classList.remove("open"));
-      }
-      lightboxModal.addEventListener("click", (e) => {
-        if (e.target === lightboxModal) lightboxModal.classList.remove("open");
-      });
-
-      /* 9. Quick Profile Summary Modal */
       const openSummaryBtn = document.getElementById("openSummaryBtn");
       const summaryModal = document.getElementById("summaryModal");
       const summaryClose = document.getElementById("summaryClose");
-      if (openSummaryBtn && summaryModal) {
-        openSummaryBtn.addEventListener("click", () => summaryModal.classList.add("open"));
-      }
-      if (summaryClose && summaryModal) {
-        summaryClose.addEventListener("click", () => summaryModal.classList.remove("open"));
-      }
-      if (summaryModal) {
-        summaryModal.addEventListener("click", (e) => {
-          if (e.target === summaryModal) summaryModal.classList.remove("open");
-        });
-      }
+      if (openSummaryBtn && summaryModal) openSummaryBtn.addEventListener("click", () => summaryModal.classList.add("open"));
+      if (summaryClose && summaryModal) summaryClose.addEventListener("click", () => summaryModal.classList.remove("open"));
+      if (summaryModal) summaryModal.addEventListener("click", (e) => { if (e.target === summaryModal) summaryModal.classList.remove("open"); });
 
-      /* 10. FAQ Accordion */
-      document.querySelectorAll(".faq-question").forEach((q) => {
-        q.addEventListener("click", () => {
-          const item = q.parentElement;
-          const answer = item.querySelector(".faq-answer");
-          const isOpen = item.classList.contains("open");
-          document.querySelectorAll(".faq-item").forEach((other) => {
-            other.classList.remove("open");
-            other.querySelector(".faq-answer").style.maxHeight = null;
-          });
-          if (!isOpen) {
-            item.classList.add("open");
-            answer.style.maxHeight = answer.scrollHeight + "px";
-          }
-        });
-      });
-
-      /* 11. Copy Email Toast */
-      const copyEmailBtn = document.getElementById("copyEmailBtn");
-      const toast = document.getElementById("toast");
-      if (copyEmailBtn && toast) {
-        copyEmailBtn.addEventListener("click", () => {
-          navigator.clipboard.writeText("narendrasolanki113@gmail.com").then(() => {
-            toast.classList.add("show");
-            setTimeout(() => toast.classList.remove("show"), 2600);
-          });
-        });
-      }
-
-      /* 12. Subtle Animated Network Canvas */
       const canvas = document.getElementById("hero-canvas");
       if (canvas && canvas.getContext) {
         const ctx = canvas.getContext("2d");
         let w, h, pts;
-
         function setup() {
           w = canvas.width = canvas.parentElement.offsetWidth;
           h = canvas.height = canvas.parentElement.offsetHeight;
-          const n = Math.min(46, Math.floor((w * h) / 17000));
+          const n = Math.min(44, Math.floor((w * h) / 18000));
           pts = Array.from({ length: n }, () => ({
-            x: Math.random() * w,
-            y: Math.random() * h,
-            vx: (Math.random() - 0.5) * 0.45,
-            vy: (Math.random() - 0.5) * 0.45,
+            x: Math.random() * w, y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 0.45, vy: (Math.random() - 0.5) * 0.45,
             r: Math.random() * 2 + 1.5
           }));
         }
-
         function animate() {
           ctx.clearRect(0, 0, w, h);
           for (let i = 0; i < pts.length; i++) {
             const p = pts[i];
-            p.x += p.vx;
-            p.y += p.vy;
+            p.x += p.vx; p.y += p.vy;
             if (p.x < 0 || p.x > w) p.vx *= -1;
             if (p.y < 0 || p.y > h) p.vy *= -1;
-
-            ctx.beginPath();
-            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-            ctx.fillStyle = "rgba(13, 148, 136, 0.48)";
-            ctx.fill();
-
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = "rgba(13, 148, 136, 0.48)"; ctx.fill();
             for (let j = i + 1; j < pts.length; j++) {
               const q = pts[j];
               const d = Math.hypot(p.x - q.x, p.y - q.y);
-              if (d < 120) {
-                ctx.beginPath();
-                ctx.moveTo(p.x, p.y);
-                ctx.lineTo(q.x, q.y);
-                ctx.strokeStyle = `rgba(15, 42, 68, ${0.13 * (1 - d / 120)})`;
-                ctx.lineWidth = 1;
-                ctx.stroke();
+              if (d < 115) {
+                ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y);
+                ctx.strokeStyle = `rgba(15, 42, 68, ${0.13 * (1 - d / 115)})`;
+                ctx.lineWidth = 1; ctx.stroke();
               }
             }
           }
           requestAnimationFrame(animate);
         }
-
-        setup();
-        animate();
-        window.addEventListener("resize", setup);
+        setup(); animate(); window.addEventListener("resize", setup);
       }
     });
   </script>
